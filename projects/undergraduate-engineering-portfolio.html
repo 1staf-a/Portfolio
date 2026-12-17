@@ -3,89 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Istafa Qureshi studied oscillating airfoils, braced wings, and vehicle drag using aerodynamic simulations and wind-tunnel measurements.">
-  <title>Undergraduate Aerodynamics Projects | Istafa Qureshi</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
+  <title>Moving airfoils, flexible wings and vehicle drag | Istafa Qureshi</title>
+  <meta name="description" content="Three studies gave me different ways to test a model, from prescribing a known motion to comparing a simulation against measurements.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="menu-lines" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#internships">Industry</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#publications">Writing</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="project-page">
-    <section class="section project-hero" id="top">
-      <div class="section-inner">
-        <a class="back-link" href="../index.html#projects">Back to projects</a>
-        <p class="eyebrow">Simulation and wind-tunnel testing</p>
-        <h1>Undergraduate Aerodynamics Projects</h1>
-        <p class="hero-statement">
-          Investigated how airflow affects a moving airfoil and a braced
-          wing, and checked a vehicle drag prediction against wind-tunnel data.
-        </p>
-        <ul class="tag-list">
-          <li>CFD</li>
-          <li>Aerodynamics</li>
-          <li>Wind-Tunnel Testing</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-muted">
-      <div class="section-inner project-detail-grid">
-        <article class="project-detail-main">
-          <h2>Heaving airfoil</h2>
-          <p>
-            Simulated turbulent flow around a heaving airfoil in ANSYS Fluent
-            using a user-defined function. Examined how the vortices shed by
-            the oscillating airfoil affect aerodynamic forces and the potential
-            for power generation.
-          </p>
-
-          <h2>Truss-braced wing</h2>
-          <p>
-            Modeled a subsonic wing using two-way fluid–structure interaction
-            in ANSYS Fluent. Examined how truss bracing affected flow-induced
-            vibration and identified high-stress regions.
-          </p>
-
-          <h2>Wind-tunnel comparison</h2>
-          <p>
-            Compared the drag coefficient predicted in Fluent for a model
-            vehicle with a coefficient calculated from wind-tunnel pressure
-            measurements.
-          </p>
-        </article>
-
-        <aside class="project-detail-aside" aria-label="Project metadata">
-          <h2>Project Notes</h2>
-          <dl class="meta-list">
-            <div>
-              <dt>Institution</dt>
-              <dd>National University of Sciences and Technology</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-  </main>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>12 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Fluids · NUST · Aerodynamics projects</div>
+  <h1>Moving airfoils, flexible wings and vehicle drag</h1>
+  <p class="lead">Three studies gave me different ways to test a model, from prescribing a known motion to comparing a simulation against measurements.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>ANSYS Fluent · Two-way FSI · Wind tunnel</p></aside>
+  <div><article><h2>Heaving airfoil</h2><p>I wrote a user-defined function for ANSYS Fluent to prescribe airfoil motion and examined changes in vortex shedding and aerodynamic forces over the oscillation cycle.</p></article>
+<article><h2>Truss-braced wing</h2><p>I modeled two-way fluid–structure interaction to study flow-induced vibration. Aerodynamic loads deform the wing, and the updated geometry changes the flow solution.</p></article>
+<article><h2>Vehicle drag</h2><p>I compared predicted vehicle drag with estimates derived from wind-tunnel pressure measurements. This involved relating a measured pressure distribution to a net force.</p></article>
+  </div>
+</div>
+<a class="next" href="mechanical-design.html"><span class="eyebrow">Next project →</span><strong>Coordinating a multi-part aircraft assembly</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
 </body>
 </html>

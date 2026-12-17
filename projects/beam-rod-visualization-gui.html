@@ -3,83 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Istafa Qureshi developed an interactive beam-deflection tool for Strength of Materials at UC Merced.">
-  <title>Interactive Beam Deflection | Istafa Qureshi</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
+  <title>Teaching beam mechanics with an interactive solver | Istafa Qureshi</title>
+  <meta name="description" content="I brought a beam solver into Strength of Materials so students could change a load and compare the linear and nonlinear predictions themselves.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="menu-lines" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#internships">Industry</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#publications">Writing</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="project-page">
-    <section class="section project-hero" id="top">
-      <div class="section-inner">
-        <a class="back-link" href="../index.html#projects">Back to projects</a>
-        <p class="eyebrow">Teaching tool</p>
-        <h1>Interactive Beam Deflection</h1>
-        <p class="hero-statement">
-          Developed an interactive tool to help students see how a load
-          changes the shape of a beam.
-        </p>
-        <ul class="tag-list">
-          <li>GUI Development</li>
-          <li>Visualization</li>
-          <li>Mechanics</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-muted">
-      <div class="section-inner project-detail-grid">
-        <article class="project-detail-main">
-          <h2>Classroom use</h2>
-          <p>
-            Integrated the beam-deflection interface into ENGR 151, Strength
-            of Materials, so students could connect a loading condition with
-            the resulting deformation. Also developed and integrated a
-            virtual teaching assistant (Vi-TA) for the course.
-          </p>
-        </article>
-
-        <aside class="project-detail-aside" aria-label="Project metadata">
-          <h2>Project Notes</h2>
-          <dl class="meta-list">
-            <div>
-              <dt>Course</dt>
-              <dd>ENGR 151 — Strength of Materials</dd>
-            </div>
-            <div>
-              <dt>Institution</dt>
-              <dd>UC Merced</dd>
-            </div>
-            <div>
-              <dt>Teaching</dt>
-              <dd><a href="../index.html#experience">Graduate TA experience</a></dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-  </main>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>06 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Software · UC Merced · ENGR 151 · 2026</div>
+  <h1>Teaching beam mechanics with an interactive solver</h1>
+  <p class="lead">I brought a beam solver into Strength of Materials so students could change a load and compare the linear and nonlinear predictions themselves.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>Python · Visualization · Vi-TA</p></aside>
+  <div><article><h2>From equation to diagram</h2><p>The interface connects the deflected centerline to shear-force and bending-moment diagrams. Holding the load fixed while switching models isolates the effect of the geometric assumptions.</p></article>
+<article><h2>Building Vi-TA</h2><p>I organized course knowledge, wrote response guidelines for a virtual teaching assistant and integrated a Python solver. The assistant can call the solver to illustrate the beam problem a student is working through.</p></article>
+<article><h2>Manuscript</h2><p>I am second author of “Rod Theory-Based GUI for Comparing Linear and Nonlinear Beam Mechanics: A Pedagogical Tool for Structural Engineering Education.” The journal venue is under consideration.</p></article>
+  </div>
+</div>
+<a class="next" href="fluid-structure-interaction-models.html"><span class="eyebrow">Next project →</span><strong>Flexible filaments in viscous flow</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
 </body>
 </html>

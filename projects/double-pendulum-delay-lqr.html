@@ -3,87 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Istafa Qureshi developed a double-pendulum model to study how delayed feedback affects oscillations in a simplified arm.">
-  <title>Delayed Feedback in a Double Pendulum | Istafa Qureshi</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
+  <title>When delayed feedback makes an arm oscillate | Istafa Qureshi</title>
+  <meta name="description" content="I tuned a two-link arm at zero feedback delay, then compared 19 delay cases to see when a controller intended to hold the arm steady would sustain an oscillation.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="menu-lines" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#internships">Industry</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#publications">Writing</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="project-page">
-    <section class="section project-hero" id="top">
-      <div class="section-inner">
-        <a class="back-link" href="../index.html#projects">Back to projects</a>
-        <p class="eyebrow">Ongoing research / mentoring</p>
-        <h1>Delayed Feedback in a Double Pendulum</h1>
-        <p class="hero-statement">
-          A control system can react too late to a change in motion. This
-          project uses two linked pendulums as a simplified arm to study how
-          that delay affects oscillations.
-        </p>
-        <ul class="tag-list">
-          <li>MATLAB / Simulink</li>
-          <li>Feedback Control</li>
-          <li>Dynamics</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-muted">
-      <div class="section-inner project-detail-grid">
-        <article class="project-detail-main">
-          <h2>Model and control</h2>
-          <p>
-            Developed a fully actuated double-pendulum model in MATLAB and
-            Simulink, with control inputs at both joints. Use the model to
-            investigate how feedback delay changes the closed-loop response
-            and to explore linear-quadratic regulator (LQR) control for
-            correcting oscillations.
-          </p>
-
-          <h2>Undergraduate research</h2>
-          <p>
-            Mentor two undergraduate researchers using the model to
-            investigate how oscillatory behavior changes with feedback delay.
-          </p>
-        </article>
-
-        <aside class="project-detail-aside" aria-label="Project metadata">
-          <h2>Project Notes</h2>
-          <dl class="meta-list">
-            <div>
-              <dt>Institution</dt>
-              <dd>UC Merced</dd>
-            </div>
-            <div>
-              <dt>Role</dt>
-              <dd>Model development and undergraduate mentoring</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-  </main>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>03 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Controls · UC Merced · Multibody dynamics · 2026</div>
+  <h1>When delayed feedback makes an arm oscillate</h1>
+  <p class="lead">I tuned a two-link arm at zero feedback delay, then compared 19 delay cases to see when a controller intended to hold the arm steady would sustain an oscillation.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>MATLAB · Simulink · PID control</p></aside>
+  <div><article><h2>Changing the delay</h2><p>I modeled a fully actuated double pendulum and varied feedback delay and link mass. Phase portraits and Fourier spectra revealed a range of sustained oscillations. Within that range, larger delays produced larger amplitudes and lower frequencies.</p></article>
+<article><h2>Perturbing the shoulder</h2><p>At 4 ms of delay I shifted the initial shoulder angle by π/8 and π/4. For each case I compared a phase-aligned average of the last 20 cycles with the baseline. Both trajectories approached the same limit cycle.</p></article>
+<article><h2>Following a path</h2><p>I reconstructed the end-effector path from joint angles and compared it with the baseline run. The 36 ms simulation diverged. The tracking controller was not independently retuned, so this is a result for the tested setup. I led model development and mentored two undergraduates.</p></article>
+  </div>
+</div>
+<a class="next" href="gas-well-ingress-losses.html"><span class="eyebrow">Next project →</span><strong>When does a simpler gas-well model work?</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
 </body>
 </html>

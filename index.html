@@ -3,510 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Istafa Qureshi, Mechanical Engineering PhD student at UC Merced. Research on flexible rods, physics-informed machine learning, and flow simulation.">
-  <title>Istafa Qureshi | Mechanical Engineering PhD Student</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <title>Computational Mechanics | Istafa Qureshi</title>
+  <meta name="description" content="Istafa Qureshi, Mechanical Engineering PhD student at UC Merced. Research in nonlinear dynamics, CFD, physics-informed learning and scientific software.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="favicon.png">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a class="brand" href="#top" aria-label="Istafa Qureshi home">IQ</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="menu-lines" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#internships">Industry</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#publications">Writing</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main">
-    <!-- Hero / editable professional introduction -->
-    <section class="hero section" id="top" aria-labelledby="hero-title">
-      <div class="section-inner hero-inner">
-        <p class="eyebrow">Computational mechanics and scientific machine learning</p>
-        <h1 id="hero-title">Istafa Qureshi</h1>
-        <p class="hero-title">Mechanical Engineering PhD Student · UC Merced</p>
-        <p class="hero-statement">
-          I study how flexible rods bend and twist, and whether their motion can
-          reveal how they resist bending. I develop neural networks that use both
-          simulated motion and the equations of mechanics during training.
-        </p>
-
-        <div class="hero-actions" aria-label="External links">
-          <a class="button button-primary" href="https://github.com/1staf-a">GitHub</a>
-          <a class="button button-secondary" href="https://linkedin.com/in/istafa-qureshi">LinkedIn</a>
-        </div>
-
-        <dl class="hero-facts" aria-label="Current academic profile">
-          <div>
-            <dt>Research advisor</dt>
-            <dd><a href="https://sites.ucmerced.edu/sgoyal/research1">Dr. Sachin Goyal</a></dd>
-          </div>
-          <div>
-            <dt>Research areas</dt>
-            <dd>Rod dynamics, feedback control, fluid–structure interaction</dd>
-          </div>
-          <div>
-            <dt>Research tools</dt>
-            <dd>Python, PyTorch, MATLAB, ANSYS Fluent, COMSOL</dd>
-          </div>
-        </dl>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="about-title">About</h2>
-        </div>
-        <div class="about-grid">
-          <div class="about-copy">
-            <p>
-              My background combines computational mechanics, computational fluid
-              dynamics (CFD), and engineering education. At NaqCoDE Technologies,
-              I ran flow simulations to compare design changes. At UC Merced, I
-              develop numerical models for research and build interactive tools
-              that help students see what mechanics equations predict.
-            </p>
-          </div>
-          <div class="academic-path" aria-label="Academic path">
-            <h3>Education</h3>
-            <ul class="fact-list">
-              <li>
-                <span>University of California, Merced</span>
-                <strong>PhD in Mechanical Engineering, Aug 2025–present</strong>
-              </li>
-              <li>
-                <span>National University of Sciences and Technology</span>
-                <strong>BS in Mechanical Engineering, Sep 2020–Jun 2024</strong>
-              </li>
-              <li>
-                <span>Selected coursework</span>
-                <strong>Fluid mechanics, numerical methods, CFD, aerodynamics</strong>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Research collaborations and internships -->
-    <section class="section section-muted" id="research" aria-labelledby="research-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="research-title">Research</h2>
-          <p>
-            My research with the
-            <a href="https://sites.ucmerced.edu/sgoyal/research1">Goyal Research Group</a>
-            explores how flexible structures deform under loads and how they
-            interact with surrounding fluids. The group applies mechanics and
-            controls to problems in biology and medicine.
-          </p>
-          <p><a href="#contact">Get in touch about research collaborations</a>.</p>
-        </div>
-        <div class="card-grid">
-          <article class="topic-card">
-            <h3><a href="projects/pinn-rod-dynamics.html">Learning from rod motion</a></h3>
-            <p>Study how a rod’s motion changes under load and what that motion can reveal about the way it bends.</p>
-          </article>
-          <article class="topic-card">
-            <h3><a href="projects/nonlinear-rod-mechanics.html">Large deflections in beams and rods</a></h3>
-            <p>When a beam bends substantially, its new shape affects how it carries the load. A Python solver models this response for a beam fixed at one end.</p>
-          </article>
-          <article class="topic-card">
-            <h3><a href="projects/fluid-structure-interaction-models.html">Fluid–structure interaction</a></h3>
-            <p>A flowing fluid can bend a thin filament, and the change in shape can alter the flow. This work explores how to capture that interaction in a simpler model.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="internships" aria-labelledby="internships-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="internships-title">Industry and internships</h2>
-          <p>
-            <strong>NaqCoDE Technologies.</strong> Developed an ANSYS Fluent
-            workflow to test how changes in design geometry affected flow
-            predictions. Standardized analysis across cases and documented the
-            findings for design decisions.
-          </p>
-          <p>
-            <strong>Thompson Rivers University.</strong> Compared two models of
-            landfill gas collection and identified how opening the outer boundary
-            affected agreement on pressure and the amount of gas collected.
-          </p>
-          <p>
-            <a href="projects/cfd-parametric-workflows.html">NaqCoDE CFD workflow</a> ·
-            <a href="projects/gas-well-ingress-losses.html">Landfill gas well study</a>
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="section section-muted" id="projects" aria-labelledby="projects-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="projects-title">Selected projects</h2>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card">
-            <div class="project-meta">Ongoing research</div>
-            <h3>Predicting how flexible rods move</h3>
-            <p>
-              Built static and three-dimensional rod models in PyTorch. Compare
-              predictions with reference solutions and investigate whether the
-              models can recover how the rod resists bending.
-            </p>
-            <ul class="tag-list">
-              <li>Physics-Informed Modeling</li>
-              <li>Rod Dynamics</li>
-            </ul>
-            <a class="project-link" href="projects/pinn-rod-dynamics.html">Rod models and evaluation</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Ongoing research / mentoring</div>
-            <h3>Delayed feedback in a double pendulum</h3>
-            <p>
-              Built a MATLAB and Simulink model of two linked pendulums. Mentor
-              two undergraduate researchers using it to study how delayed
-              control signals affect oscillations.
-            </p>
-            <ul class="tag-list">
-              <li>MATLAB / Simulink</li>
-              <li>Feedback Control</li>
-              <li>Dynamics</li>
-            </ul>
-            <a class="project-link" href="projects/double-pendulum-delay-lqr.html">Pendulum model</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Research software</div>
-            <h3>Large deflections in a cantilever</h3>
-            <p>
-              Implemented a Python solver to study how a beam fixed at one end
-              bends under different loads, accounting for large changes in shape.
-            </p>
-            <ul class="tag-list">
-              <li>Python</li>
-              <li>Numerical Methods</li>
-              <li>Rod Mechanics</li>
-            </ul>
-            <a class="project-link" href="projects/nonlinear-rod-mechanics.html">Cantilever solver</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Industry experience</div>
-            <h3>Flow simulations for design comparisons</h3>
-            <p>
-              Built repeatable ANSYS Fluent workflows to compare design variants
-              and report how sensitive flow predictions were to design changes.
-            </p>
-            <ul class="tag-list">
-              <li>ANSYS Fluent</li>
-              <li>CFD</li>
-              <li>Post-processing</li>
-            </ul>
-            <a class="project-link" href="projects/cfd-parametric-workflows.html">Fluent workflow</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Teaching tool</div>
-            <h3>Interactive beam deflection</h3>
-            <p>
-              Developed and integrated an interactive tool into Strength of
-              Materials so students could visualize how beams bend under load.
-            </p>
-            <ul class="tag-list">
-              <li>GUI Development</li>
-              <li>Visualization</li>
-              <li>Mechanics</li>
-            </ul>
-            <a class="project-link" href="projects/beam-rod-visualization-gui.html">Beam teaching tool</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Multiphysics</div>
-            <h3>Flexible filaments in flow</h3>
-            <p>
-              Led early work on a variational model for how flowing fluid and
-              flexible biological filaments affect each other.
-            </p>
-            <ul class="tag-list">
-              <li>Fluid–Structure Interaction</li>
-              <li>Reduced-Order Modeling</li>
-              <li>Computational Mechanics</li>
-            </ul>
-            <a class="project-link" href="projects/fluid-structure-interaction-models.html">Filament model</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Research report</div>
-            <h3>Pressure losses in a landfill gas well</h3>
-            <p>
-              Compared a COMSOL simulation with a simpler model of gas entering a
-              horizontal well. Pressure predictions were similar with a closed
-              outer boundary and diverged when it was open.
-            </p>
-            <ul class="tag-list">
-              <li>COMSOL</li>
-              <li>Java API</li>
-              <li>Reduced-Order Modeling</li>
-            </ul>
-            <a class="project-link" href="projects/gas-well-ingress-losses.html">Gas well findings</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Undergraduate research</div>
-            <h3>Wind loads on a square cylinder</h3>
-            <p>
-              Developed a two-dimensional MATLAB model of flow past a square
-              cylinder to study how wind loads on a simplified building vary over time.
-            </p>
-            <ul class="tag-list">
-              <li>MATLAB</li>
-              <li>Aerodynamics</li>
-              <li>Wind–Structure Interaction</li>
-            </ul>
-            <a class="project-link" href="projects/bluff-body-flow-model.html">Square cylinder model</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-meta">Earlier engineering work</div>
-            <h3>Undergraduate aerodynamics projects</h3>
-            <p>
-              Simulated an oscillating airfoil and a braced wing, and compared
-              predicted vehicle drag with estimates from wind-tunnel measurements.
-            </p>
-            <ul class="tag-list">
-              <li>CFD</li>
-              <li>Aerodynamics</li>
-              <li>Wind-Tunnel Testing</li>
-            </ul>
-            <a class="project-link" href="projects/undergraduate-engineering-portfolio.html">Aerodynamics studies</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="experience-title">Experience</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">Aug 2025–present</div>
-            <div class="timeline-content">
-              <h3>Graduate Student Researcher</h3>
-              <p class="timeline-place">University of California, Merced · Merced, CA</p>
-              <ul>
-                <li>Implemented <a href="projects/pinn-rod-dynamics.html">nonlinear rod models</a> in Python and PyTorch from the lab’s MATLAB formulation. Direct ongoing neural-network experiments with feedback from Dr. Sachin Goyal.</li>
-                <li>Mentor two undergraduate researchers studying <a href="projects/double-pendulum-delay-lqr.html">delayed feedback in a double pendulum</a>.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">Aug 2025–present</div>
-            <div class="timeline-content">
-              <h3>Graduate Teaching Assistant</h3>
-              <p class="timeline-place">University of California, Merced · Merced, CA</p>
-              <ul>
-                <li><strong>ENGR 057 — Statics and Dynamics.</strong> Led problem-solving sessions and graded assignments.</li>
-                <li><strong>ENGR 151 — Strength of Materials.</strong> Delivered lectures and contributed to lab and assessment materials. Integrated a virtual teaching assistant and an <a href="projects/beam-rod-visualization-gui.html">interactive beam-deflection tool</a>.</li>
-                <li><strong>ME 021 — Engineering Computing</strong></li>
-                <li><strong>ME 137 — Computer Aided Engineering</strong></li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">Jun 2024–Jul 2025</div>
-            <div class="timeline-content">
-              <h3>CFD Design Engineer I</h3>
-              <p class="timeline-place">NaqCoDE Technologies · Islamabad, Pakistan</p>
-              <ul>
-                <li>Prepared complex CAD geometry and ran <a href="projects/cfd-parametric-workflows.html">parametric studies in ANSYS Fluent</a> to assess sensitivity to design changes.</li>
-                <li>Standardized simulation data storage and analysis, documented results for design decisions, and trained interns in simulation workflows.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">Fall 2023</div>
-            <div class="timeline-content">
-              <h3>Undergraduate Research</h3>
-              <p class="timeline-place">National University of Sciences and Technology</p>
-              <p>
-                Developed a <a href="projects/bluff-body-flow-model.html">MATLAB model of flow past a square cylinder</a>
-                to study oscillations in aerodynamic loads on a simplified building geometry.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-date">Summer 2023</div>
-            <div class="timeline-content">
-              <h3>Mitacs Globalink Research Intern</h3>
-              <p class="timeline-place">Thompson Rivers University · Kamloops, BC</p>
-              <p>
-                Modeled landfill gas flow through porous waste and into a horizontal
-                well. Compared <a href="projects/gas-well-ingress-losses.html">COMSOL and quasi-one-dimensional predictions</a>
-                and documented how agreement depended on the outer boundary condition.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <div class="recognition">
-          <h3>Recognition</h3>
-          <ul class="compact-list">
-            <li>ME Grad Symposium Best Presentation Award, Feb 2026</li>
-            <li>Rector's Gold Medal for Best Final Year Project, Oct 2024</li>
-            <li>Mitacs Globalink Research Internship Award, Dec 2023</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Publications and writing -->
-    <section class="section section-muted" id="publications" aria-labelledby="publications-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="publications-title">Research writing</h2>
-        </div>
-
-        <div class="writing-list">
-          <article class="writing-item">
-            <p class="writing-type">Mitacs Globalink internship report</p>
-            <h3>Modeling ingress losses into a horizontal landfill gas well: Reconciling 2D turbulent flow and quasi-1D approximation</h3>
-            <p>Istafa Qureshi · Thompson Rivers University · 2023</p>
-            <a href="projects/gas-well-ingress-losses.html">Project summary</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="section-inner">
-        <div class="section-heading">
-          <h2 id="skills-title">Technical skills</h2>
-        </div>
-
-        <div class="skills-grid">
-          <section class="skill-group" aria-labelledby="programming-title">
-            <h3 id="programming-title">Programming</h3>
-            <ul class="pill-list">
-              <li>Python</li>
-              <li>PyTorch</li>
-              <li>MATLAB</li>
-              <li>C++</li>
-              <li>Bash</li>
-              <li>Java</li>
-            </ul>
-          </section>
-
-          <section class="skill-group" aria-labelledby="simulation-title">
-            <h3 id="simulation-title">Simulation / CFD</h3>
-            <ul class="pill-list">
-              <li>ANSYS Fluent</li>
-              <li>STAR-CCM+</li>
-              <li>COMSOL</li>
-              <li>XFOIL</li>
-              <li>Mesh convergence</li>
-            </ul>
-          </section>
-
-          <section class="skill-group" aria-labelledby="mechanics-title">
-            <h3 id="mechanics-title">Mechanics / Modeling</h3>
-            <ul class="pill-list">
-              <li>Computational Mechanics</li>
-              <li>Structural Dynamics</li>
-              <li>Fluid-Structure Interaction</li>
-              <li>Rod Mechanics</li>
-              <li>Finite Element Analysis</li>
-            </ul>
-          </section>
-
-          <section class="skill-group" aria-labelledby="controls-title">
-            <h3 id="controls-title">Controls / Numerical Methods</h3>
-            <ul class="pill-list">
-              <li>LQR</li>
-              <li>Numerical Integration</li>
-              <li>Dynamical Systems</li>
-              <li>Reduced-Order Modeling</li>
-              <li>Solver behavior</li>
-            </ul>
-          </section>
-
-          <section class="skill-group" aria-labelledby="visualization-title">
-            <h3 id="visualization-title">Visualization / Tools</h3>
-            <ul class="pill-list">
-              <li>Simulink</li>
-              <li>Simscape</li>
-              <li>Scientific Visualization</li>
-              <li>GUI Development</li>
-              <li>Matplotlib</li>
-            </ul>
-          </section>
-
-          <section class="skill-group" aria-labelledby="cad-title">
-            <h3 id="cad-title">CAD / Engineering Tools</h3>
-            <ul class="pill-list">
-              <li>SOLIDWORKS</li>
-              <li>Fusion 360</li>
-              <li>PTC Creo</li>
-              <li>CATIA</li>
-              <li>FDM 3D printing</li>
-            </ul>
-          </section>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="section-inner contact-inner">
-        <div>
-          <h2 id="contact-title">Contact</h2>
-          <p>
-            Email me to discuss research collaborations or computational mechanics internships.
-          </p>
-        </div>
-        <address class="contact-list">
-          <a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu</a>
-          <a href="https://linkedin.com/in/istafa-qureshi">linkedin.com/in/istafa-qureshi</a>
-          <a href="https://github.com/1staf-a">github.com/1staf-a</a>
-        </address>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="section-inner footer-inner">
-      <p>&copy; <span id="current-year">2026</span> Istafa Qureshi.</p>
-    </div>
-  </footer>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Writing</a><a href="cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main">
+<section class="hero" id="about">
+  <div id="research">
+    <div class="eyebrow"><span class="dot"></span> Mechanical Engineering PhD · UC Merced</div>
+    <h1>Istafa<br>Qureshi</h1>
+    <p class="lead">I study how flexible structures move and how they interact with the fluid around them.</p>
+    <p>My work connects nonlinear mechanics, scientific machine learning and computational fluid dynamics. I build numerical models and test where their predictions hold up.</p>
+    <div class="actions"><a class="button" href="#projects">Explore projects ↓</a><a class="line" href="cv.html">View CV ↗</a></div>
+  </div>
+  <figure class="demo">
+  <figcaption><span>01 / Elastic cantilever</span><a href="projects/nonlinear-rod-mechanics.html">Model notes ↗</a></figcaption>
+  <svg class="plot" viewBox="0 0 484 397" role="img" aria-labelledby="plot-title plot-desc">
+    <title id="plot-title">Cantilever under a vertical tip load</title>
+    <desc id="plot-desc">A beam clamped at the left bends upward. Faint curves show a family of equilibrium shapes. The highlighted curve changes with the load slider.</desc>
+    <defs><pattern id="grid" x="64" y="348" width="35.6" height="35.6" patternUnits="userSpaceOnUse"><path d="M35.6 0H0V35.6" stroke="#31576a" stroke-width="1" fill="none"/></pattern></defs>
+    <rect x="28.4" y="27.6" width="427.2" height="356" fill="url(#grid)"/>
+    <path d="M64 27V348 H455" stroke="#567182" stroke-dasharray="3 5" fill="none"/>
+    <g fill="none" stroke="#71c8e5" stroke-width="1.2">
+    <path opacity="0.25" d="M64 348 L72.90 347.98 L81.80 347.92 L90.70 347.82 L99.60 347.69 L108.50 347.52 L117.39 347.32 L126.29 347.08 L135.19 346.81 L144.08 346.50 L152.98 346.17 L161.87 345.80 L170.76 345.41 L179.65 344.99 L188.54 344.54 L197.43 344.07 L206.31 343.57 L215.20 343.05 L224.08 342.50 L232.96 341.93 L241.84 341.34 L250.72 340.74 L259.60 340.11 L268.48 339.46 L277.35 338.80 L286.22 338.12 L295.10 337.43 L303.97 336.72 L312.84 336.00 L321.71 335.27 L330.58 334.53 L339.45 333.78 L348.31 333.01 L357.18 332.24 L366.05 331.47 L374.91 330.69 L383.78 329.90 L392.64 329.11 L401.51 328.31 L410.37 327.52 L419.24 326.72"/>
+    <path opacity="0.28" d="M64 348 L72.90 347.96 L81.80 347.84 L90.70 347.65 L99.59 347.39 L108.49 347.05 L117.38 346.64 L126.26 346.17 L135.15 345.63 L144.03 345.03 L152.90 344.36 L161.77 343.64 L170.64 342.86 L179.50 342.03 L188.36 341.14 L197.21 340.20 L206.05 339.21 L214.89 338.17 L223.72 337.09 L232.55 335.97 L241.38 334.80 L250.19 333.60 L259.01 332.36 L267.82 331.08 L276.62 329.77 L285.42 328.43 L294.21 327.06 L303.00 325.66 L311.79 324.24 L320.57 322.79 L329.35 321.32 L338.12 319.84 L346.89 318.33 L355.66 316.81 L364.43 315.28 L373.19 313.73 L381.96 312.18 L390.72 310.61 L399.48 309.04 L408.24 307.47 L417.00 305.90"/>
+    <path opacity="0.31" d="M64 348 L72.90 347.94 L81.80 347.76 L90.69 347.46 L99.58 347.04 L108.47 346.51 L117.34 345.88 L126.21 345.14 L135.07 344.30 L143.92 343.36 L152.76 342.32 L161.59 341.20 L170.41 339.98 L179.21 338.68 L188.00 337.30 L196.78 335.84 L205.55 334.30 L214.30 332.69 L223.04 331.01 L231.77 329.26 L240.48 327.45 L249.19 325.58 L257.87 323.65 L266.55 321.67 L275.22 319.64 L283.87 317.56 L292.51 315.44 L301.15 313.28 L309.77 311.07 L318.38 308.83 L326.99 306.56 L335.58 304.26 L344.18 301.93 L352.76 299.58 L361.34 297.21 L369.91 294.82 L378.48 292.42 L387.05 290.00 L395.61 287.58 L404.17 285.14 L412.73 282.71"/>
+    <path opacity="0.34" d="M64 348 L72.90 347.92 L81.80 347.66 L90.69 347.25 L99.57 346.68 L108.44 345.95 L117.29 345.08 L126.14 344.06 L134.96 342.91 L143.77 341.62 L152.55 340.20 L161.32 338.65 L170.06 336.99 L178.78 335.21 L187.48 333.31 L196.15 331.31 L204.80 329.21 L213.42 327.01 L222.02 324.72 L230.60 322.34 L239.15 319.87 L247.67 317.32 L256.18 314.70 L264.66 312.01 L273.12 309.24 L281.56 306.42 L289.98 303.54 L298.38 300.60 L306.76 297.61 L315.13 294.57 L323.48 291.49 L331.82 288.37 L340.14 285.22 L348.45 282.03 L356.75 278.82 L365.04 275.58 L373.32 272.33 L381.60 269.06 L389.87 265.78 L398.14 262.49 L406.41 259.20"/>
+    <path opacity="0.37" d="M64 348 L72.90 347.89 L81.79 347.56 L90.68 347.02 L99.54 346.27 L108.39 345.32 L117.22 344.18 L126.02 342.85 L134.79 341.34 L143.53 339.65 L152.23 337.80 L160.90 335.78 L169.54 333.62 L178.13 331.30 L186.68 328.84 L195.19 326.24 L203.67 323.52 L212.10 320.67 L220.49 317.70 L228.84 314.62 L237.15 311.43 L245.42 308.15 L253.65 304.76 L261.85 301.29 L270.01 297.74 L278.13 294.10 L286.22 290.40 L294.28 286.62 L302.31 282.78 L310.31 278.89 L318.29 274.94 L326.24 270.95 L334.17 266.91 L342.09 262.83 L349.98 258.72 L357.86 254.59 L365.73 250.43 L373.59 246.25 L381.44 242.05 L389.28 237.85 L397.12 233.64"/>
+    <path opacity="0.40" d="M64 348 L72.90 347.86 L81.79 347.45 L90.66 346.77 L99.51 345.84 L108.33 344.65 L117.12 343.23 L125.86 341.58 L134.56 339.70 L143.21 337.61 L151.81 335.32 L160.36 332.82 L168.84 330.14 L177.27 327.28 L185.64 324.25 L193.94 321.05 L202.19 317.70 L210.37 314.20 L218.49 310.56 L226.55 306.79 L234.55 302.89 L242.50 298.87 L250.38 294.75 L258.21 290.51 L265.99 286.19 L273.71 281.76 L281.39 277.26 L289.02 272.68 L296.60 268.02 L304.15 263.30 L311.65 258.52 L319.13 253.68 L326.57 248.80 L333.98 243.87 L341.36 238.91 L348.73 233.91 L356.08 228.89 L363.41 223.85 L370.73 218.79 L378.05 213.72 L385.36 208.64"/>
+    <path opacity="0.42" d="M64 348 L72.90 347.83 L81.78 347.32 L90.64 346.50 L99.47 345.36 L108.25 343.91 L116.98 342.18 L125.65 340.17 L134.25 337.89 L142.79 335.36 L151.24 332.58 L159.62 329.57 L167.91 326.34 L176.11 322.90 L184.23 319.25 L192.27 315.42 L200.21 311.40 L208.07 307.22 L215.83 302.88 L223.52 298.38 L231.11 293.75 L238.63 288.98 L246.06 284.09 L253.42 279.08 L260.70 273.96 L267.91 268.74 L275.05 263.43 L282.13 258.04 L289.15 252.56 L296.11 247.02 L303.02 241.41 L309.88 235.74 L316.69 230.01 L323.47 224.25 L330.22 218.44 L336.93 212.60 L343.62 206.73 L350.29 200.84 L356.95 194.93 L363.59 189.01 L370.23 183.08"/>
+    <path opacity="0.45" d="M64 348 L72.90 347.80 L81.78 347.19 L90.62 346.20 L99.41 344.83 L108.14 343.11 L116.80 341.04 L125.37 338.65 L133.85 335.95 L142.23 332.94 L150.50 329.66 L158.66 326.11 L166.71 322.30 L174.63 318.26 L182.44 313.99 L190.13 309.51 L197.70 304.82 L205.15 299.96 L212.48 294.91 L219.70 289.70 L226.80 284.34 L233.80 278.84 L240.68 273.20 L247.47 267.44 L254.15 261.57 L260.75 255.59 L267.25 249.51 L273.67 243.35 L280.01 237.10 L286.28 230.78 L292.48 224.40 L298.62 217.96 L304.70 211.46 L310.73 204.92 L316.72 198.33 L322.67 191.72 L328.59 185.07 L334.49 178.40 L340.37 171.72 L346.23 165.02 L352.09 158.32"/>
+    <path opacity="0.48" d="M64 348 L72.90 347.76 L81.77 347.05 L90.59 345.89 L99.34 344.29 L108.01 342.28 L116.58 339.88 L125.04 337.10 L133.37 333.97 L141.56 330.51 L149.62 326.72 L157.53 322.64 L165.29 318.28 L172.89 313.66 L180.35 308.80 L187.64 303.71 L194.79 298.40 L201.78 292.89 L208.63 287.20 L215.32 281.34 L221.88 275.33 L228.30 269.16 L234.59 262.86 L240.75 256.44 L246.79 249.90 L252.71 243.26 L258.53 236.52 L264.24 229.70 L269.86 222.80 L275.39 215.83 L280.84 208.79 L286.21 201.69 L291.52 194.55 L296.77 187.36 L301.96 180.13 L307.11 172.88 L312.23 165.59 L317.31 158.29 L322.37 150.96 L327.41 143.63 L332.45 136.29"/>
+    <path opacity="0.51" d="M64 348 L72.89 347.72 L81.76 346.91 L90.55 345.58 L99.26 343.76 L107.86 341.47 L116.33 338.73 L124.66 335.58 L132.82 332.04 L140.82 328.14 L148.63 323.88 L156.27 319.31 L163.72 314.44 L170.98 309.29 L178.04 303.88 L184.93 298.24 L191.62 292.38 L198.14 286.31 L204.47 280.06 L210.63 273.64 L216.62 267.06 L222.46 260.34 L228.13 253.48 L233.66 246.51 L239.05 239.43 L244.31 232.24 L249.44 224.97 L254.45 217.62 L259.35 210.19 L264.16 202.70 L268.87 195.15 L273.50 187.55 L278.05 179.90 L282.53 172.21 L286.96 164.49 L291.33 156.74 L295.67 148.96 L299.97 141.17 L304.24 133.36 L308.50 125.55 L312.75 117.73"/>
+    <path opacity="0.54" d="M64 348 L72.89 347.68 L81.74 346.75 L90.51 345.24 L99.17 343.17 L107.68 340.58 L116.03 337.49 L124.19 333.95 L132.15 329.98 L139.91 325.61 L147.44 320.88 L154.76 315.81 L161.84 310.42 L168.70 304.75 L175.33 298.82 L181.74 292.64 L187.93 286.25 L193.91 279.66 L199.68 272.88 L205.25 265.94 L210.63 258.85 L215.83 251.63 L220.85 244.28 L225.70 236.82 L230.40 229.26 L234.95 221.61 L239.36 213.88 L243.64 206.08 L247.80 198.21 L251.86 190.29 L255.81 182.31 L259.67 174.30 L263.45 166.24 L267.16 158.15 L270.80 150.03 L274.39 141.88 L277.94 133.72 L281.45 125.54 L284.93 117.35 L288.39 109.15 L291.85 100.95"/>
+    <path opacity="0.57" d="M64 348 L72.89 347.64 L81.72 346.58 L90.45 344.86 L99.04 342.51 L107.44 339.58 L115.64 336.12 L123.60 332.15 L131.32 327.73 L138.79 322.88 L145.99 317.65 L152.92 312.07 L159.58 306.16 L165.97 299.97 L172.10 293.52 L177.98 286.84 L183.60 279.94 L188.98 272.85 L194.13 265.59 L199.06 258.18 L203.77 250.63 L208.29 242.96 L212.61 235.18 L216.75 227.31 L220.73 219.34 L224.54 211.30 L228.21 203.20 L231.75 195.03 L235.16 186.81 L238.45 178.54 L241.64 170.23 L244.73 161.89 L247.74 153.51 L250.68 145.11 L253.55 136.68 L256.37 128.24 L259.14 119.78 L261.87 111.31 L264.57 102.83 L267.26 94.35 L269.94 85.86"/>
+    <path opacity="0.60" d="M64 348 L72.89 347.58 L81.70 346.37 L90.38 344.40 L98.87 341.74 L107.13 338.42 L115.12 334.52 L122.84 330.08 L130.25 325.16 L137.35 319.79 L144.13 314.03 L150.59 307.91 L156.74 301.48 L162.58 294.77 L168.13 287.81 L173.38 280.62 L178.36 273.25 L183.07 265.69 L187.52 257.99 L191.74 250.15 L195.73 242.20 L199.51 234.14 L203.09 225.99 L206.48 217.77 L209.70 209.47 L212.76 201.11 L215.67 192.70 L218.44 184.24 L221.09 175.75 L223.62 167.21 L226.05 158.65 L228.39 150.06 L230.65 141.45 L232.83 132.83 L234.95 124.18 L237.02 115.53 L239.04 106.86 L241.02 98.18 L242.98 89.50 L244.93 80.82 L246.86 72.13"/>
+    <path opacity="0.63" d="M64 348 L72.88 347.51 L81.67 346.10 L90.27 343.83 L98.62 340.77 L106.68 336.99 L114.40 332.57 L121.77 327.58 L128.77 322.08 L135.39 316.14 L141.63 309.80 L147.50 303.11 L153.02 296.13 L158.19 288.88 L163.02 281.41 L167.54 273.75 L171.76 265.91 L175.70 257.93 L179.38 249.83 L182.81 241.61 L186.01 233.31 L188.99 224.93 L191.78 216.47 L194.39 207.96 L196.82 199.40 L199.10 190.80 L201.25 182.16 L203.26 173.49 L205.15 164.80 L206.94 156.08 L208.64 147.34 L210.25 138.59 L211.79 129.82 L213.25 121.05 L214.67 112.26 L216.03 103.46 L217.36 94.66 L218.65 85.86 L219.92 77.05 L221.18 68.24 L222.43 59.43"/>
+    </g>
+    <path d="M64 348H420" stroke="#95b2c1" stroke-width="1.8" stroke-dasharray="7 6"/>
+    <path d="M64 321V375 M64 322l-11 11m11 0l-11 11m11 0l-11 11m11 0l-11 11m11 0l-11 11" stroke="#f6faff" stroke-width="2"/>
+    <path id="curve" d="M64 348 L72.89 347.73 L81.76 346.93 L90.56 345.62 L99.28 343.83 L107.89 341.58 L116.37 338.89 L124.71 335.79 L132.90 332.30 L140.92 328.45 L148.77 324.26 L156.44 319.75 L163.93 314.94 L171.24 309.86 L178.36 304.52 L185.30 298.95 L192.06 293.16 L198.64 287.16 L205.04 280.98 L211.27 274.63 L217.34 268.12 L223.25 261.47 L229.01 254.68 L234.62 247.78 L240.10 240.76 L245.44 233.64 L250.66 226.44 L255.77 219.15 L260.77 211.78 L265.67 204.35 L270.48 196.86 L275.20 189.32 L279.85 181.73 L284.43 174.10 L288.96 166.44 L293.44 158.75 L297.87 151.03 L302.27 143.29 L306.65 135.55 L311.01 127.79 L315.36 120.02" fill="none" stroke="#cdf874" stroke-width="4" stroke-linecap="round"/>
+    <g id="tip" transform="translate(315.3604840543899 120.02265709000437)" fill="#cdf874"><circle r="6" stroke="#102835" stroke-width="2"/><g id="force-arrow"><path d="M0 -8V-36m-5 6 5-7 5 7" stroke="currentColor" fill="none" stroke-width="2"/><text x="10" y="-22">F</text></g></g>
+    <g fill="#bfced7" font-size="13"><text x="415" y="370">L</text><text x="42" y="38">y</text><text x="42" y="352">0</text></g>
+  </svg>
+  <div class="metrics"><label for="force">Load FL²/EI <output id="value" for="force">3.5</output></label><div>Tip rise y/L <output id="deflection" for="force">0.640</output></div><div>Tip rotation <output id="angle" for="force">60.7°</output></div></div>
+  <div class="slider" data-enhance hidden><span>0</span><input id="force" type="range" min="0" max="10" value="3.5" step="0.1" aria-label="Dimensionless tip load"><span>10</span></div>
+</figure>
+</section>
+<section class="band" id="internships">
+  <div class="eyebrow">Selected results</div>
+  <div class="highlights"><a href="projects/fluid-structure-interaction-models.html"><span class="eyebrow">UC Merced ↗</span><strong>Best talk</strong><span>Best Presentation at the 2026 Mechanical Engineering Graduate Symposium.</span></a>
+<a href="projects/cfd-parametric-workflows.html"><span class="eyebrow">Industrial CFD ↗</span><strong>40 million</strong><span>Cells in the largest CFD meshes I worked with in industry.</span></a>
+<a href="projects/double-pendulum-delay-lqr.html"><span class="eyebrow">Nonlinear control ↗</span><strong>19 delays</strong><span>Feedback cases compared in a two-link arm simulation.</span></a></div>
+</section>
+<section class="band" id="projects">
+  <div class="sectionhead"><h2>Project index</h2><span class="eyebrow" id="count" aria-live="polite">13 projects</span></div>
+  <div class="filters" data-enhance hidden role="group" aria-label="Filter by field"><button data-filter="All" aria-pressed="true">All</button><button data-filter="Mechanics" aria-pressed="false">Mechanics</button><button data-filter="Fluids" aria-pressed="false">Fluids</button><button data-filter="Controls" aria-pressed="false">Controls</button><button data-filter="Software" aria-pressed="false">Software</button><button data-filter="Design" aria-pressed="false">Design</button></div>
+  <ol class="index">
+    <li data-field="Mechanics"><a href="projects/pinn-rod-dynamics.html"><span class="num">01</span><span class="field">Mechanics</span><span class="name">The mechanics of flexible rods</span><span class="tools">Nonlinear dynamics · Elasticity</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Fluids"><a href="projects/cfd-parametric-workflows.html"><span class="num">02</span><span class="field">Fluids</span><span class="name">Making flow simulations comparable</span><span class="tools">ANSYS Fluent · STAR-CCM+ · Python</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Controls"><a href="projects/double-pendulum-delay-lqr.html"><span class="num">03</span><span class="field">Controls</span><span class="name">When delayed feedback makes an arm oscillate</span><span class="tools">MATLAB · Simulink · PID control</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Fluids"><a href="projects/gas-well-ingress-losses.html"><span class="num">04</span><span class="field">Fluids</span><span class="name">When does a simpler gas-well model work?</span><span class="tools">COMSOL · Java API · MATLAB</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Mechanics"><a href="projects/nonlinear-rod-mechanics.html"><span class="num">05</span><span class="field">Mechanics</span><span class="name">Large deflections in a cantilever</span><span class="tools">Python · Boundary value problems</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Software"><a href="projects/beam-rod-visualization-gui.html"><span class="num">06</span><span class="field">Software</span><span class="name">Teaching beam mechanics with an interactive solver</span><span class="tools">Python · Visualization · Vi-TA</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Mechanics"><a href="projects/fluid-structure-interaction-models.html"><span class="num">07</span><span class="field">Mechanics</span><span class="name">Flexible filaments in viscous flow</span><span class="tools">Variational mechanics · Fluid–structure interaction</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Software"><a href="projects/finite-difference-solvers.html"><span class="num">08</span><span class="field">Software</span><span class="name">Writing a finite-difference solver in C++</span><span class="tools">C++ · Laplace and Poisson equations</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Controls"><a href="projects/fixed-wing-stabilization.html"><span class="num">09</span><span class="field">Controls</span><span class="name">Closing a pitch and roll control loop</span><span class="tools">Arduino Uno · MPU6050 · PID</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Design"><a href="projects/printed-polymers.html"><span class="num">10</span><span class="field">Design</span><span class="name">Testing printed polymers for implant prototypes</span><span class="tools">Design of experiments · 3D printing · Mechanical tests</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Fluids"><a href="projects/bluff-body-flow-model.html"><span class="num">11</span><span class="field">Fluids</span><span class="name">Unsteady loads on a square cylinder</span><span class="tools">MATLAB · Aerodynamics</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Fluids"><a href="projects/undergraduate-engineering-portfolio.html"><span class="num">12</span><span class="field">Fluids</span><span class="name">Moving airfoils, flexible wings and vehicle drag</span><span class="tools">ANSYS Fluent · Two-way FSI · Wind tunnel</span><span aria-hidden="true">↗</span></a></li>
+    <li data-field="Design"><a href="projects/mechanical-design.html"><span class="num">13</span><span class="field">Design</span><span class="name">Coordinating a multi-part aircraft assembly</span><span class="tools">PTC Creo · Fusion 360 · SOLIDWORKS</span><span aria-hidden="true">↗</span></a></li>
+  </ol>
+</section>
+<section class="band split" id="experience">
+  <div><div class="eyebrow">Background</div><h2>Experience</h2><a class="line" href="cv.html">Full CV ↗</a></div>
+  <div>
+    <article><span class="eyebrow">Aug 2025 – present · UC Merced</span><h3>Doctoral research</h3><p>With <a href="https://sites.ucmerced.edu/sgoyal/research1">Dr. Sachin Goyal</a>, I study nonlinear rod mechanics. I began the research in August 2025. My Graduate Student Researcher appointment starts in January 2027.</p></article>
+    <article><span class="eyebrow">Aug 2025 – Dec 2026 · UC Merced</span><h3>Graduate Teaching Assistant</h3><p>Across five assignments covering approximately 390 course enrollments, I taught mechanics, supported engineering computing and CAD courses, and developed <a href="projects/beam-rod-visualization-gui.html">Vi-TA and a beam visualization tool</a>. I also mentored two undergraduates studying delayed feedback.</p></article>
+    <article><span class="eyebrow">Jun 2024 – Jul 2025 · NaqCoDE Technologies</span><h3>CFD Design Engineer I</h3><p>I ran compressible and incompressible flow simulations, automated case setup and analysis in Python, and standardized how the CFD team exchanged data with CAD, structures and controls engineers.</p></article>
+    <article><span class="eyebrow">Summer 2023 · Thompson Rivers University</span><h3>Mitacs Globalink Research Intern</h3><p>I coupled porous and turbulent flow in COMSOL and used the Java API to investigate why two models of landfill gas collection disagreed.</p></article>
+  </div>
+</section>
+<section class="band split" id="publications">
+  <div><div class="eyebrow">Scholarship</div><h2>Writing<br> &amp; talks</h2></div>
+  <div>
+    <article><span class="eyebrow">Manuscript · Second author</span><h3><a href="projects/beam-rod-visualization-gui.html">Rod Theory-Based GUI for Comparing Linear and Nonlinear Beam Mechanics: A Pedagogical Tool for Structural Engineering Education</a></h3><p>Journal venue under consideration.</p></article>
+    <article><span class="eyebrow">Best Presentation · February 2026</span><h3><a href="projects/fluid-structure-interaction-models.html">A Variational Approach to Fluid–Structure Interaction of Slender Filaments</a></h3><p>Mechanical Engineering Graduate Symposium, UC Merced.</p></article>
+    <article><span class="eyebrow">Research report · 2023</span><h3><a href="https://tru.arcabc.ca/node/3700">Modeling ingress losses into a horizontal landfill gas well: Reconciling 2D turbulent flow and quasi-1D approximation ↗</a></h3><p>Thompson Rivers University, Kamloops, Canada.</p></article>
+    <article><span class="eyebrow">Journal service</span><p>I have reviewed manuscripts for <em>Journal of Elasticity</em> and <em>Computational Mechanics</em>.</p></article>
+  </div>
+</section>
+<section class="band split" id="skills">
+  <div><div class="eyebrow">Technical background</div><h2>Methods<br> &amp; tools</h2></div>
+  <div><article><h3>Scientific computing</h3><p>Python, PyTorch, NumPy, Matplotlib, C++, MATLAB, GNU Octave, Java, Bash and Git.</p></article>
+<article><h3>Simulation and control</h3><p>ANSYS Fluent, STAR-CCM+, COMSOL Multiphysics, Simulink, finite differences, mesh convergence, PID and LQR control.</p></article>
+<article><h3>Design and experiments</h3><p>SpaceClaim, SOLIDWORKS, PTC Creo, Fusion 360, 3D printing, mechanical testing and design of experiments.</p></article></div>
+</section></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
 </body>
 </html>

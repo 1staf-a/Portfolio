@@ -3,93 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Istafa Qureshi developed ANSYS Fluent workflows at NaqCoDE Technologies to compare flow predictions across design variants.">
-  <title>Flow Simulations for Design Comparisons | Istafa Qureshi</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
+  <title>Making flow simulations comparable | Istafa Qureshi</title>
+  <meta name="description" content="A change in a predicted force can come from the geometry, the operating point or the mesh. My job was to give design teams a defensible way to tell those effects apart.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="menu-lines" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#internships">Industry</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#publications">Writing</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="project-page">
-    <section class="section project-hero" id="top">
-      <div class="section-inner">
-        <a class="back-link" href="../index.html#projects">Back to projects</a>
-        <p class="eyebrow">Industry experience</p>
-        <h1>Flow Simulations for Design Comparisons</h1>
-        <p class="hero-statement">
-          Built a repeatable workflow at NaqCoDE Technologies to see how
-          design changes affected predicted flow and give engineers a
-          consistent basis for comparing designs.
-        </p>
-        <ul class="tag-list">
-          <li>ANSYS Fluent</li>
-          <li>CFD</li>
-          <li>Post-processing</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-muted">
-      <div class="section-inner project-detail-grid">
-        <article class="project-detail-main">
-          <h2>Geometry and simulation setup</h2>
-          <p>
-            Prepared complex computer-aided design (CAD) geometry for
-            computational fluid dynamics (CFD) studies in ANSYS Fluent.
-            Set up parametric simulations to evaluate how changes to the
-            design affected the predicted flow.
-          </p>
-
-          <h2>Post-processing and design decisions</h2>
-          <p>
-            Standardized how simulation data were stored and post-processed
-            so cases could be compared consistently. Analyzed sensitivity
-            to design changes, documented numerical results and modeling
-            limitations in technical reports, and trained interns to use
-            the team’s simulation workflows.
-          </p>
-        </article>
-
-        <aside class="project-detail-aside" aria-label="Project metadata">
-          <h2>Project Notes</h2>
-          <dl class="meta-list">
-            <div>
-              <dt>Company</dt>
-              <dd>NaqCoDE Technologies</dd>
-            </div>
-            <div>
-              <dt>Position</dt>
-              <dd>CFD Design Engineer I</dd>
-            </div>
-            <div>
-              <dt>Dates</dt>
-              <dd>June 2024–July 2025</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-  </main>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>02 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Fluids · NaqCoDE Technologies · 2024–25</div>
+  <h1>Making flow simulations comparable</h1>
+  <p class="lead">A change in a predicted force can come from the geometry, the operating point or the mesh. My job was to give design teams a defensible way to tell those effects apart.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>ANSYS Fluent · STAR-CCM+ · Python</p></aside>
+  <div><article><h2>Building the mesh</h2><p>I prepared complex CAD geometry in SpaceClaim, refined boundary layers and resolved moving-mesh problems in two-way fluid–structure interaction simulations. Meshes ranged from 100,000 to 40 million cells.</p></article>
+<article><h2>Checking the result</h2><p>I worked across subsonic, transonic and supersonic flows in steady and transient cases. I used the Grid Convergence Index to assess discretization sensitivity and checked residuals, flow patterns and forces against physical expectations and lower-fidelity calculations.</p></article>
+<article><h2>Sharing a design comparison</h2><p>I wrote Python tools for parameter setup, meshing, solver configuration and post-processing. Excel macros gave CAD, structures and controls colleagues a shared format for the results. I trained four interns and two employees in the workflow.</p></article>
+  </div>
+</div>
+<a class="next" href="double-pendulum-delay-lqr.html"><span class="eyebrow">Next project →</span><strong>When delayed feedback makes an arm oscillate</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
 </body>
 </html>

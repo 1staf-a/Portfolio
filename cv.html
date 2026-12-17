@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curriculum vitae | Istafa Qureshi</title>
+  <meta name="description" content="Research, teaching, professional experience, awards and academic service of Istafa Qureshi.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#publications">Writing</a><a href="cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="index.html">← Home</a><button class="button" data-print data-enhance hidden>Print / Save as PDF</button></div>
+<section class="cv"><span class="eyebrow">Curriculum vitae</span><h1>Istafa Qureshi</h1>
+<p>Merced, CA · <a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu</a> · <a href="https://github.com/1staf-a">github.com/1staf-a</a> · <a href="https://linkedin.com/in/istafa-qureshi">LinkedIn</a></p>
+<h2>Education</h2>
+<h3>University of California, Merced  |  PhD in Mechanical Engineering  |  Aug 2025–present</h3>
+<p>Scientific Computing, Numerical Analysis I, Continuum Mechanics, Linear Multivariable Control</p>
+<h3>National University of Sciences and Technology (NUST)  |  Islamabad, Pakistan</h3>
+<p>BS in Mechanical Engineering  ·  Sep 2020–Jun 2024</p>
+<h2>Research and professional experience</h2>
+<h3>Doctoral Research  |  University of California, Merced  |  Aug 2025–present</h3>
+<p>Advisor Dr. Sachin Goyal  ·  Graduate Student Researcher appointment begins Jan 2027</p>
+<p class="bullet">Study the mechanics of flexible rods, from static bending to motion in three dimensions. My broader interests include scientific computing and fluid–structure interaction.</p>
+<h3>CFD Design Engineer I  |  NaqCoDE Technologies  |  Islamabad, Pakistan  |  Jun 2024–Jul 2025</h3>
+<p class="bullet">Ran steady and transient computational fluid dynamics (CFD) simulations in ANSYS Fluent and STAR-CCM+ across subsonic, transonic and supersonic regimes on meshes of 100,000 to 40 million cells.</p>
+<p class="bullet">Refined boundary layers and regions with steep gradients. Evaluated mesh sensitivity with the Grid Convergence Index (GCI) and checked results against lower-fidelity predictions.</p>
+<p class="bullet">Automated parameter sweeps, meshing, solver configuration, data extraction and post-processing in Python. Built Excel macros that CAD, structures and controls teams used to exchange simulation data.</p>
+<p class="bullet">Trained four interns and two employees in simulation setup, convergence checks and interpretation of results.</p>
+<p class="bullet">Prepared complex CAD geometry in SpaceClaim and resolved moving-mesh issues in two-way fluid–structure interaction simulations. Applied Spalart–Allmaras, k–epsilon and k–omega turbulence models.</p>
+<h3>Mitacs Globalink Research Intern  |  Thompson Rivers University, Canada  |  Summer 2023</h3>
+<p class="bullet">Coupled Darcy flow through porous waste to turbulent pipe flow in a 2D axisymmetric COMSOL model of a horizontal landfill gas well.</p>
+<p class="bullet">Automated sweeps of outlet pressure, permeability and aperture count with the COMSOL Java API. Compared the results with a quasi-one-dimensional model in MATLAB and GNU Octave.</p>
+<p class="bullet">Identified the outer boundary as a source of model disagreement. Both models predicted the same collected gas mass with a sealed boundary, but diverged with an atmospheric boundary.</p>
+<h2>Selected research and engineering projects</h2>
+<h3>Feedback delay in a two-link arm  |  UC Merced  |  2026</h3>
+<p class="bullet">Led development of a fully actuated double pendulum in MATLAB and Simulink. Tuned PID controllers at zero delay and compared 19 delay cases using phase portraits and fast Fourier transforms (FFT).</p>
+<p class="bullet">Found that oscillation amplitude increased and frequency decreased with delay in the sustained regime. Shoulder perturbations at 4 ms approached the same limit cycle as the baseline.</p>
+<p class="bullet">Reconstructed the end-effector path from joint angles using forward kinematics. Identified divergence at 36 ms of feedback delay in the tracking simulation.</p>
+<p class="bullet">Mentored two undergraduates studying delayed feedback and guided undergraduate work on arc-length continuation for nonlinear systems.</p>
+<h3>Nonlinear cantilever solver  |  Python  |  UC Merced</h3>
+<p class="bullet">Ported a planar rod model to Python. Compared linear and nonlinear predictions of deflection, shear force and bending moment under tip forces, end moments and distributed loads.</p>
+<p class="bullet">Used arc length to show where the small-deflection approximation distorts beam geometry under large rotations. Source code at <a href="https://github.com/1staf-a/2D_RodModel">github.com/1staf-a/2D_RodModel</a>.</p>
+<h3>Flexible filaments in viscous flow  |  UC Merced  |  2026</h3>
+<p class="bullet">Proposed a reduced-order fluid–structure interaction (FSI) formulation based on Gauss’s principle of least constraint to couple large filament deformations with the surrounding flow.</p>
+<h3>Finite-difference solvers  |  C++  |  NUST</h3>
+<p class="bullet">Implemented structured-grid solvers for the Laplace and Poisson equations using classes and dynamic memory. Applied prescribed boundary values and updated interior nodes in place using neighboring values.</p>
+<h3>Aerodynamics and fluid–structure interaction  |  NUST</h3>
+<p class="bullet">Prescribed heaving airfoil motion with a Fluent user-defined function and studied the resulting unsteady forces. Modeled two-way fluid–structure interaction in a truss-braced wing.</p>
+<p class="bullet">Compared vehicle drag predictions with estimates from wind-tunnel pressure measurements. Developed a separate MATLAB model of inviscid flow past a square cylinder to study fluctuating loads.</p>
+<h3>Fixed-wing stabilization  |  Arduino Uno, C++  |  NUST</h3>
+<p class="bullet">Built a pitch and roll controller using an MPU6050 sensor, PID feedback and servo commands. Integrated a manual radio-control override and verified corrective responses in ground tests.</p>
+<h3>3D-printed polymer prototypes for orthopedic implants  |  NUST  |  2024</h3>
+<p class="bullet">Evaluated candidate materials, designed a prototype and helped test printed specimens on a three-person team. Used a Taguchi L9 design to study nozzle temperature, layer height and raster angle.</p>
+<p class="bullet">Compared tensile, flexural and impact performance using grey relational analysis. The project earned the Rector’s Gold Medal for Best Final Year Project.</p>
+<h3>Mechanical design and assembly  |  NUST</h3>
+<p class="bullet">Led a team building a Supermarine Spitfire assembly in PTC Creo from drawings. Coordinated component modeling and resolved fit issues. Used Fusion 360 for a human-powered vehicle design.</p>
+<h2>Teaching and academic service</h2>
+<h3>Graduate Teaching Assistant  |  University of California, Merced  |  Aug 2025–Dec 2026</h3>
+<p class="bullet">Supported approximately 390 course enrollments across five assignments in Statics and Dynamics, Strength of Materials, Engineering Computing and Computer Aided Engineering.</p>
+<p class="bullet">Led problem sessions and lectures. Developed Vi-TA, a virtual teaching assistant that uses course materials and a Python solver to illustrate beam deflection, shear force and bending moment.</p>
+<p class="bullet">Across seven evaluated sections of Statics and Dynamics and Strength of Materials, 74 of 94 respondents rated overall instruction 6 or 7 on a seven-point scale.</p>
+<p class="bullet">Set course-specific reference and response rules for Vi-TA. Enabled students to compare linear and nonlinear beam shapes under identical loads and examine how large rotations affect the predictions.</p>
+<h3>Peer review</h3>
+<p>Reviewed journal manuscripts for Journal of Elasticity and Computational Mechanics (Springer).</p>
+<h2>Manuscript, presentation and research report</h2>
+<h3>Manuscript  |  Second author</h3>
+<p>Rod Theory-Based GUI for Comparing Linear and Nonlinear Beam Mechanics: A Pedagogical Tool for Structural Engineering Education</p>
+<h3>Award-winning presentation  |  UC Merced Mechanical Engineering Graduate Symposium  |  Feb 2026</h3>
+<p>A Variational Approach to Fluid–Structure Interaction of Slender Filaments</p>
+<h3>Research report  |  Thompson Rivers University  |  2023</h3>
+<p>Modeling ingress losses into a horizontal landfill gas well: Reconciling 2D turbulent flow and quasi-1D approximation  ·  <a href="https://tru.arcabc.ca/node/3700">tru.arcabc.ca/node/3700</a></p>
+<h2>Honors</h2>
+<p>Best Presentation, Mechanical Engineering Graduate Symposium, UC Merced  ·  Feb 2026</p>
+<p>Rector’s Gold Medal for Best Final Year Project, NUST  ·  Oct 2024</p>
+<p>Mitacs Globalink Research Internship Award  ·  Dec 2023</p>
+<h2>Technical skills</h2>
+<p>Software  |  Python, NumPy, PyTorch (CUDA), C++, Java, MATLAB, GNU Octave, Bash, Git</p>
+<p>Numerics  |  Finite differences, nonlinear boundary value problems, numerical integration, dynamical systems</p>
+<p>Simulation  |  COMSOL Java API, ANSYS Fluent, STAR-CCM+, Simulink, Matplotlib</p>
+<p>Mechanics  |  Multibody dynamics, PID and LQR control, kinematics, fluid–structure interaction</p>
+<p>Design  |  SOLIDWORKS, PTC Creo, Fusion 360, SpaceClaim, 3D printing and mechanical testing</p></section></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body>
+</html>

@@ -3,81 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Istafa Qureshi developed a Python solver to study large deflections in slender beams and rods under different loads.">
-  <title>Large Deflections in a Cantilever | Istafa Qureshi</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
+  <title>Large deflections in a cantilever | Istafa Qureshi</title>
+  <meta name="description" content="How far can a beam bend before the small-deflection assumption changes the answer? I ported a planar rod model to Python to compare the predicted shapes under identical loads.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
-        <span class="menu-lines" aria-hidden="true"></span>
-        <span class="sr-only">Toggle navigation</span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../index.html#research">Research</a>
-        <a href="../index.html#internships">Industry</a>
-        <a href="../index.html#projects">Projects</a>
-        <a href="../index.html#experience">Experience</a>
-        <a href="../index.html#publications">Writing</a>
-        <a href="../index.html#skills">Skills</a>
-        <a href="../index.html#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="project-page">
-    <section class="section project-hero" id="top">
-      <div class="section-inner">
-        <a class="back-link" href="../index.html#projects">Back to projects</a>
-        <p class="eyebrow">Research software</p>
-        <h1>Large Deflections in a Cantilever</h1>
-        <p class="hero-statement">
-          When a beam fixed at one end bends substantially, its changing shape
-          affects how it carries the load. A Python solver models that response
-          under different loads.
-        </p>
-        <ul class="tag-list">
-          <li>Python</li>
-          <li>Numerical Methods</li>
-          <li>Rod Mechanics</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section-muted">
-      <div class="section-inner project-detail-grid">
-        <article class="project-detail-main">
-          <h2>Mechanical model and solver</h2>
-          <p>
-            Developed a nonlinear elasticity model for slender beams and rods
-            and implemented a custom Python solver. Analyzed the response of
-            a cantilever under varying loads while retaining geometric
-            nonlinearity, which accounts for how the deformed geometry changes
-            the mechanical response.
-          </p>
-        </article>
-
-        <aside class="project-detail-aside" aria-label="Project metadata">
-          <h2>Project Notes</h2>
-          <dl class="meta-list">
-            <div>
-              <dt>Institution</dt>
-              <dd>UC Merced</dd>
-            </div>
-            <div>
-              <dt>Role</dt>
-              <dd>Model development and Python implementation</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </section>
-  </main>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>05 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Mechanics · UC Merced · Research software</div>
+  <h1>Large deflections in a cantilever</h1>
+  <p class="lead">How far can a beam bend before the small-deflection assumption changes the answer? I ported a planar rod model to Python to compare the predicted shapes under identical loads.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>Python · Boundary value problems</p><a class="line" href="https://github.com/1staf-a/2D_RodModel">Explore the Python solver ↗</a></aside>
+  <div><article><h2>Prescribing the load</h2><p>I compared tip forces, end moments and distributed loads. For each loading case I examined the centerline, internal shear and bending moment.</p></article>
+<article><h2>Checking the geometry</h2><p>In a large rotation, the tip moves back toward the clamp as well as across the original beam axis. The nonlinear inextensible model preserves centerline length. The linear approximation can produce an apparent increase in length.</p></article>
+<article><h2>From solver to classroom</h2><p>Putting both predictions on the same axes lets students see where a small-angle approximation starts to matter. The interactive figure on the homepage illustrates one simplified tip-load case.</p></article>
+  <article><h2>The interactive cantilever</h2><p>The <a href="../index.html#about">homepage example</a> solves the static planar elastica for a vertical tip force F, length L and constant bending stiffness EI. With normalized arc length u, the tangent angle satisfies θ″(u) = −(FL²/EI) cos θ. The clamp fixes θ(0) = 0 and the free end has zero bending moment, θ′(1) = 0.</p><p>A shooting method finds the tip angle. Integrating the unit tangent gives the centerline. The pale curves show other loads for comparison. This is an illustrative calculation with no experimental data.</p></article></div>
+</div>
+<a class="next" href="beam-rod-visualization-gui.html"><span class="eyebrow">Next project →</span><strong>Teaching beam mechanics with an interactive solver</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
 </body>
 </html>

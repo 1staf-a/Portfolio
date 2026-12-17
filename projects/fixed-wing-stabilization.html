@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Closing a pitch and roll control loop | Istafa Qureshi</title>
+  <meta name="description" content="I built a fixed-wing stabilization prototype that translates measured aircraft tilt into corrective servo movement and lets the operator take control.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>09 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Controls · NUST · Embedded systems</div>
+  <h1>Closing a pitch and roll control loop</h1>
+  <p class="lead">I built a fixed-wing stabilization prototype that translates measured aircraft tilt into corrective servo movement and lets the operator take control.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>Arduino Uno · MPU6050 · PID</p></aside>
+  <div><article><h2>From sensor to actuator</h2><p>I connected an MPU6050 inertial sensor to an Arduino Uno, implemented pitch and roll PID feedback and sent the corrections to the control-surface servos.</p></article>
+<article><h2>Manual override</h2><p>I added a pass-through path for radio commands. Pilot input could override the automatic corrections.</p></article>
+<article><h2>Ground testing</h2><p>Tilting the aircraft on the ground produced corrective control-surface movement. Controller tuning remained incomplete and the prototype did not fly.</p></article>
+  </div>
+</div>
+<a class="next" href="printed-polymers.html"><span class="eyebrow">Next project →</span><strong>Testing printed polymers for implant prototypes</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body>
+</html>

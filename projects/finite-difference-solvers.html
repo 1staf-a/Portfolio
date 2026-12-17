@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing a finite-difference solver in C++ | Istafa Qureshi</title>
+  <meta name="description" content="I built structured-grid solvers to see how local updates to neighboring nodes produce a solution across an entire domain.">
+  <meta name="theme-color" content="#f7f7f2">
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
+  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
+</header>
+<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>08 / 13</span></div>
+<section class="intro">
+  <div class="eyebrow">Software · NUST · Numerical methods</div>
+  <h1>Writing a finite-difference solver in C++</h1>
+  <p class="lead">I built structured-grid solvers to see how local updates to neighboring nodes produce a solution across an entire domain.</p>
+</section>
+<div class="band detail">
+  <aside><span class="eyebrow">Methods &amp; tools</span><p>C++ · Laplace and Poisson equations</p></aside>
+  <div><article><h2>Representing the grid</h2><p>I used C++ classes and dynamically allocated storage to represent the solution on a rectangular grid. Prescribed values on the edges set the boundary conditions.</p></article>
+<article><h2>Updating the interior</h2><p>For the Laplace equation the interior stencil uses adjacent values. For the Poisson equation the update also includes a source term. I implemented the iterations in place so each sweep can use values already updated in that sweep.</p></article>
+<article><h2>Scope</h2><p>These were undergraduate numerical implementations for prescribed boundary values. The exercise connected matrix storage, indexing and update order to the discrete equations.</p></article>
+  </div>
+</div>
+<a class="next" href="fixed-wing-stabilization.html"><span class="eyebrow">Next project →</span><strong>Closing a pitch and roll control loop</strong></a></main>
+<footer id="contact"><div class="wrap">
+  <div class="eyebrow">Contact / Merced, California</div>
+  <h2>Research collaborations<br>and internships</h2>
+  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
+</div></footer>
+</body>
+</html>
