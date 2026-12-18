@@ -7,4 +7,4 @@ Open index.html locally or serve the directory over HTTP. The portfolio uses sta
 - The homepage features PINNs, industrial CFD, landfill gas collection and feedback-induced tremors. Extras contains the standalone nonlinear rod solver and additional projects.
 - The project pages share styles.css and script.js. The printable CV and four earlier case studies retain their original layout through archive.css and archive.js.
 - The PINN page shares the homepage network drawing. The beam demo uses the Beam Explorer linear beam and nonlinear rod calculations. The cylinder wake and gas well are SVG schematics.
-- The pendulum page uses a free-motion illustration. The text summarizes the separate controlled simulations for static posture and moving targets.
+- The pendulum page includes a free-motion illustration and two rendered videos of controlled motion. The videos pause off-screen. The source simulation data stays private.
