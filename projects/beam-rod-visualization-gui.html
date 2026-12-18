@@ -3,37 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Teaching beam mechanics with an interactive solver | Istafa Qureshi</title>
-  <meta name="description" content="I brought a beam solver into Strength of Materials so students could change a load and compare the linear and nonlinear predictions themselves.">
-  <meta name="theme-color" content="#f7f7f2">
-  <link rel="icon" href="../favicon.png">
+  <meta name="description" content="Istafa Qureshi developed an interactive beam-deflection tool for Strength of Materials at UC Merced.">
+  <title>Interactive Beam Deflection | Istafa Qureshi</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
+  <script src="beam-demo.js" defer></script>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header class="wrap mast">
-  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
-  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
-</header>
-<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>06 / 13</span></div>
-<section class="intro">
-  <div class="eyebrow">Software · UC Merced · ENGR 151 · 2026</div>
-  <h1>Teaching beam mechanics with an interactive solver</h1>
-  <p class="lead">I brought a beam solver into Strength of Materials so students could change a load and compare the linear and nonlinear predictions themselves.</p>
-</section>
-<div class="band detail">
-  <aside><span class="eyebrow">Methods &amp; tools</span><p>Python · Visualization · Vi-TA</p></aside>
-  <div><article><h2>From equation to diagram</h2><p>The interface connects the deflected centerline to shear-force and bending-moment diagrams. Holding the load fixed while switching models isolates the effect of the geometric assumptions.</p></article>
-<article><h2>Building Vi-TA</h2><p>I organized course knowledge, wrote response guidelines for a virtual teaching assistant and integrated a Python solver. The assistant can call the solver to illustrate the beam problem a student is working through.</p></article>
-<article><h2>Manuscript</h2><p>I am second author of “Rod Theory-Based GUI for Comparing Linear and Nonlinear Beam Mechanics: A Pedagogical Tool for Structural Engineering Education.” The journal venue is under consideration.</p></article>
-  </div>
-</div>
-<a class="next" href="fluid-structure-interaction-models.html"><span class="eyebrow">Next project →</span><strong>Flexible filaments in viscous flow</strong></a></main>
-<footer id="contact"><div class="wrap">
-  <div class="eyebrow">Contact / Merced, California</div>
-  <h2>Research collaborations<br>and internships</h2>
-  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
-</div></footer>
+<body class="visual-project">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#internships">Industry</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Writing</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="project-page">
+    <section class="section project-hero" id="top">
+      <div class="section-inner">
+        <div>
+          <a class="back-link" href="../index.html#projects">Back to projects</a>
+          <p class="eyebrow">Teaching tool</p>
+          <h1>Interactive Beam Deflection</h1>
+          <p class="hero-statement">
+            I developed an interactive beam visualization for ENGR 151, Strength of
+            Materials, at UC Merced. The teaching objective was to connect the equations of
+            bending with the shape of a loaded beam.
+          </p>
+          <ul class="tag-list">
+            <li>GUI Development</li>
+            <li>Visualization</li>
+            <li>Mechanics</li>
+          </ul>
+        </div>
+        <figure class="project-visual">
+          <div class="beam-demo" hidden>
+            <svg viewBox="0 0 510 325" role="img" aria-label="Cantilever with a transverse tip force. Dashed lavender shows linear theory and solid mint shows the nonlinear rod.">
+              <defs><pattern id="grid" width="35" height="35" x="9" y="25" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#28334d"/></pattern></defs>
+              <rect x="44" y="25" width="420" height="280" fill="url(#grid)"/>
+              <g fill="none" stroke-linecap="round">
+                <path d="M44 60H464" stroke="#8290aa" stroke-dasharray="3 7" stroke-width="2"/>
+                <path d="M44 28V95 M44 30l-16 16 M44 46l-16 16 M44 62l-16 16 M44 78l-16 16" stroke="#aec0de" stroke-width="3"/>
+                <path class="linear" stroke="#b5a2ff" stroke-width="4" stroke-dasharray="8 8"/>
+                <path class="rod" stroke="#53ead0" stroke-width="5"/>
+                <g class="tip" stroke="#f4f6ff" stroke-width="3">
+                  <circle r="6" fill="#53ead0"/>
+                  <path d="M0 -48V-14 M-7 -23L0 -14L7 -23"/>
+                </g>
+              </g>
+            </svg>
+            <label>Tip load <input type="range" min="0" max="120" value="90" step="1" aria-label="Tip load in newtons"><output></output></label>
+            <div class="beam-values"><span>Linear <b class="linear-value"></b></span><span>Nonlinear <b class="rod-value"></b></span></div>
+          </div>
+          <figcaption>Tip deflection for a 1.2 m cantilever with EI = 100 N&middot;m&sup2; &middot; <a href="https://dasranjan28419.github.io/Beam_Explorer/">Open Beam Explorer</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="section-inner project-detail-grid">
+        <article class="project-detail-main">
+
+          <h2>Comparing beam and rod models</h2>
+          <p>
+            The interface lets students examine how a beam deflects under load and compare
+            linear and nonlinear predictions. The comparison illustrates why a model based
+            on small rotations can become less accurate as the beam undergoes large changes
+            in orientation.
+          </p>
+
+          <h2>Classroom use</h2>
+          <p>
+            I integrated the visualization into ENGR 151 alongside a virtual teaching
+            assistant (Vi-TA) that I developed for the course.
+          </p>
+        </article>
+
+        <aside class="project-detail-aside" aria-label="Project metadata">
+          <h2>Project Notes</h2>
+          <dl class="meta-list">
+            <div>
+              <dt>Course</dt>
+              <dd>ENGR 151 — Strength of Materials</dd>
+            </div>
+            <div>
+              <dt>Institution</dt>
+              <dd>UC Merced</dd>
+            </div>
+            <div>
+              <dt>Teaching</dt>
+              <dd><a href="../index.html#experience">Graduate TA experience</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

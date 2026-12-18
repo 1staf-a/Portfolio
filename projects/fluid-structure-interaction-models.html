@@ -3,37 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Flexible filaments in viscous flow | Istafa Qureshi</title>
-  <meta name="description" content="A thin filament deforms as fluid moves around it. Its changing shape then alters the fluid forces. I proposed a way to describe the coupled motion with fewer variables.">
-  <meta name="theme-color" content="#f7f7f2">
-  <link rel="icon" href="../favicon.png">
+  <meta name="description" content="Istafa Qureshi explores reduced-order models for flexible filaments and the fluids that flow around them.">
+  <title>Flexible Filaments in Flow | Istafa Qureshi</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header class="wrap mast">
-  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
-  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
-</header>
-<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>07 / 13</span></div>
-<section class="intro">
-  <div class="eyebrow">Mechanics · UC Merced · Graduate Symposium · 2026</div>
-  <h1>Flexible filaments in viscous flow</h1>
-  <p class="lead">A thin filament deforms as fluid moves around it. Its changing shape then alters the fluid forces. I proposed a way to describe the coupled motion with fewer variables.</p>
-</section>
-<div class="band detail">
-  <aside><span class="eyebrow">Methods &amp; tools</span><p>Variational mechanics · Fluid–structure interaction</p></aside>
-  <div><article><h2>The physical question</h2><p>An economical model needs to retain large rotations of the filament and the way fluid forces depend on the evolving shape. This coupling motivates my interest in slender biological structures.</p></article>
-<article><h2>The proposed approach</h2><p>I explored Gauss’s principle of least constraint as the basis for a reduced-order formulation. A working coupled solver and comparisons with reference simulations remain future work.</p></article>
-<article><h2>Presentation</h2><p>“A Variational Approach to Fluid–Structure Interaction of Slender Filaments” received Best Presentation at the UC Merced Mechanical Engineering Graduate Symposium in February 2026.</p></article>
-  </div>
-</div>
-<a class="next" href="finite-difference-solvers.html"><span class="eyebrow">Next project →</span><strong>Writing a finite-difference solver in C++</strong></a></main>
-<footer id="contact"><div class="wrap">
-  <div class="eyebrow">Contact / Merced, California</div>
-  <h2>Research collaborations<br>and internships</h2>
-  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
-</div></footer>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#internships">Industry</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Writing</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="project-page">
+    <section class="section project-hero" id="top">
+      <div class="section-inner">
+        <a class="back-link" href="../index.html#projects">Back to projects</a>
+        <p class="eyebrow">Early-stage research</p>
+        <h1>Flexible Filaments in Flow</h1>
+        <p class="hero-statement">
+          I investigated how to represent the interaction between a slender biological
+          filament and a surrounding fluid while retaining the effects of large
+          deformation.
+        </p>
+        <ul class="tag-list">
+          <li>Fluid–Structure Interaction</li>
+          <li>Reduced-Order Modeling</li>
+          <li>Computational Mechanics</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="section-inner project-detail-grid">
+        <article class="project-detail-main">
+
+          <h2>Coupling fluid forces and filament motion</h2>
+          <p>
+            Fluid forces deform the filament, and the resulting changes in shape and
+            velocity alter the forces acting along its length. A reduced model must account
+            for this feedback as the filament moves.
+          </p>
+
+          <h2>Variational formulation</h2>
+          <p>
+            I led the initial development of a variational formulation for low to moderate
+            Reynolds numbers. The objective was to describe filament deformation and fluid
+            loading within a common mechanical framework. The work remains at the
+            formulation stage.
+          </p>
+        </article>
+
+        <aside class="project-detail-aside" aria-label="Project metadata">
+          <h2>Project Notes</h2>
+          <dl class="meta-list">
+            <div>
+              <dt>Institution</dt>
+              <dd>UC Merced</dd>
+            </div>
+            <div>
+              <dt>Role</dt>
+              <dd>Early-stage formulation development</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

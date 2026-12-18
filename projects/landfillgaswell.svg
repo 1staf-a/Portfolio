@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="510 235 3290 2080">
+<title>Gas entering a horizontal perforated collection well</title>
+<defs>
+  <pattern id="pores" width="134" height="126" patternUnits="userSpaceOnUse">
+    <g fill="#989fe8"><circle cx="17" cy="18" r="7"/><circle cx="84" cy="75" r="10"/><circle cx="114" cy="12" r="4"/><circle cx="36" cy="98" r="4"/></g>
+  </pattern>
+  <linearGradient id="waste" x2="0" y2="1">
+    <stop stop-color="#7663ff" stop-opacity=".06"/><stop offset=".5" stop-color="#58dfff" stop-opacity=".22"/><stop offset="1" stop-color="#7663ff" stop-opacity=".06"/>
+  </linearGradient>
+</defs>
+<rect x="568" y="299" width="3175" height="1968" fill="url(#waste)" rx="40"/>
+<rect x="568" y="299" width="3175" height="1968" fill="url(#pores)" opacity=".33"/>
+<rect x="720" y="1179" width="2913" height="181" fill="#091320"/>
+<path d="M718 1179 3633 1179" stroke="#9dbeff" stroke-width="18" stroke-miterlimit="8" stroke-dasharray="220 82.5" fill="none" fill-rule="evenodd"/>
+<path d="M718 1360 3633 1360" stroke="#9dbeff" stroke-width="18" stroke-miterlimit="8" stroke-dasharray="220 82.5" fill="none" fill-rule="evenodd"/>
+<path d="M568 1561 3742.72 1561" stroke="#8798d7" stroke-width="7" stroke-linecap="square" stroke-miterlimit="8" stroke-dasharray="35 34" fill="none" fill-rule="evenodd"/>
+<path d="M568 2267 3742.72 2267" stroke="#8798d7" stroke-width="7" stroke-linecap="square" stroke-miterlimit="8" stroke-dasharray="35 34" fill="none" fill-rule="evenodd"/>
+<path d="M568 299 3742.72 299" stroke="#8798d7" stroke-width="7" stroke-linecap="square" stroke-miterlimit="8" stroke-dasharray="35 34" fill="none" fill-rule="evenodd"/>
+<path d="M568 1005 3742.72 1005" stroke="#8798d7" stroke-width="7" stroke-linecap="square" stroke-miterlimit="8" stroke-dasharray="35 34" fill="none" fill-rule="evenodd"/>
+<path d="M3.8667e-06-10.3125 910.938-10.3122 910.938 10.3128-3.8667e-06 10.3125ZM900.625-30.9372 962.5 0.000360892 900.625 30.9378Z" fill="#60ffe0" transform="matrix(-1 0 0 1 2237 1274.5)"/>
+<path d="M675.5 1269.5C675.5 1213.72 696.095 1168.5 721.5 1168.5 746.905 1168.5 767.5 1213.72 767.5 1269.5 767.5 1325.28 746.905 1370.5 721.5 1370.5 696.095 1370.5 675.5 1325.28 675.5 1269.5Z" stroke="#a9cdff" stroke-width="11" stroke-miterlimit="8" fill="#132b44" fill-rule="evenodd"/>
+<path d="M3587.5 1269.5C3587.5 1213.72 3608.09 1168.5 3633.5 1168.5 3658.91 1168.5 3679.5 1213.72 3679.5 1269.5 3679.5 1325.28 3658.91 1370.5 3633.5 1370.5 3608.09 1370.5 3587.5 1325.28 3587.5 1269.5Z" stroke="#a9cdff" stroke-width="11" stroke-miterlimit="8" fill="#132b44" fill-rule="evenodd"/>
+<path d="M984.937 728.5 984.938 1114.22 978.063 1114.22 978.062 728.5ZM995.25 1109.64 981.5 1137.14 967.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M1286.94 728.5 1286.94 1114.22 1280.06 1114.22 1280.06 728.5ZM1297.25 1109.64 1283.5 1137.14 1269.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M1587.94 728.5 1587.94 1114.22 1581.06 1114.22 1581.06 728.5ZM1598.25 1109.64 1584.5 1137.14 1570.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M1889.94 728.5 1889.94 1114.22 1883.06 1114.22 1883.06 728.5ZM1900.25 1109.64 1886.5 1137.14 1872.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M2191.94 728.5 2191.94 1114.22 2185.06 1114.22 2185.06 728.5ZM2202.25 1109.64 2188.5 1137.14 2174.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M2492.94 728.5 2492.94 1114.22 2486.06 1114.22 2486.06 728.5ZM2503.25 1109.64 2489.5 1137.14 2475.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M2794.94 728.5 2794.94 1114.22 2788.06 1114.22 2788.06 728.5ZM2805.25 1109.64 2791.5 1137.14 2777.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M3096.94 728.5 3096.94 1114.22 3090.06 1114.22 3090.06 728.5ZM3107.25 1109.64 3093.5 1137.14 3079.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M3397.94 728.5 3397.94 1114.22 3391.06 1114.22 3391.06 728.5ZM3408.25 1109.64 3394.5 1137.14 3380.75 1109.64Z" fill="#64eed8" stroke="#64eed8" stroke-width="5"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 981.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 1283.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 1584.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 1886.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 2188.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 2489.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 2791.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 3093.5 1814.14)"/>
+<path d="M3.4375-3.03584e-06 3.43784 385.723-3.43716 385.723-3.4375 3.03584e-06ZM13.7503 381.14 0.000360892 408.64-13.7497 381.14Z" fill="#64eed8" stroke="#64eed8" stroke-width="5" transform="matrix(1 0 0 -1 3394.5 1814.14)"/>
+</svg>

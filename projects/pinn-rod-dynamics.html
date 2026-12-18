@@ -3,36 +3,114 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The mechanics of flexible rods | Istafa Qureshi</title>
-  <meta name="description" content="How do slender structures bend and twist under load? My doctoral research at UC Merced focuses on the mechanics of flexible rods.">
-  <meta name="theme-color" content="#f7f7f2">
-  <link rel="icon" href="../favicon.png">
+  <meta name="description" content="I use physics-informed neural networks to predict rod deformation and investigate whether simulated motion can reveal the relationship between bending moment and curvature.">
+  <title>Physics-Informed Neural Networks for Nonlinear Rod Dynamics | Istafa Qureshi</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header class="wrap mast">
-  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
-  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
-</header>
-<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>01 / 13</span></div>
-<section class="intro">
-  <div class="eyebrow">Mechanics · UC Merced · Doctoral research</div>
-  <h1>The mechanics of flexible rods</h1>
-  <p class="lead">How do slender structures bend and twist under load? My doctoral research at UC Merced focuses on the mechanics of flexible rods.</p>
-</section>
-<div class="band detail">
-  <aside><span class="eyebrow">Research group</span><p><a href="https://sites.ucmerced.edu/sgoyal/research1">Goyal Research Group ↗</a></p></aside>
-  <div><article><h2>Why rods?</h2><p>A thin structure can undergo a large change in shape while stretching very little. A fishing rod, a cable and a biological filament all show why geometry matters in mechanics.</p></article>
-<article><h2>From shape to motion</h2><p>I study static bending and three-dimensional motion with Dr. Sachin Goyal. I am interested in how a flexible structure responds to loading and how that response changes when the surrounding fluid moves.</p></article>
-<article><h2>Explore the mechanics</h2><p>The <a href="nonlinear-rod-mechanics.html">cantilever example</a> shows how large rotations affect a beam’s shape. My <a href="fluid-structure-interaction-models.html">graduate symposium presentation</a> explores the related problem of flexible filaments interacting with a fluid.</p></article></div>
-</div>
-<a class="next" href="cfd-parametric-workflows.html"><span class="eyebrow">Next project →</span><strong>Making flow simulations comparable</strong></a></main>
-<footer id="contact"><div class="wrap">
-  <div class="eyebrow">Contact / Merced, California</div>
-  <h2>Research collaborations<br>and internships</h2>
-  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
-</div></footer>
+<body class="visual-project">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#internships">Industry</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Writing</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="project-page">
+    <section class="section project-hero" id="top">
+      <div class="section-inner">
+        <div>
+          <a class="back-link" href="../index.html#research">Back to research &amp; engineering</a>
+          <p class="eyebrow">Ongoing research</p>
+          <h1>Physics-Informed Neural Networks for Nonlinear Rod Dynamics</h1>
+          <p class="hero-statement">
+            My doctoral research examines whether the motion of a flexible rod contains
+            enough information to identify its nonlinear bending law. This law relates local
+            curvature to the internal moment required to bend the rod.
+          </p>
+          <ul class="tag-list">
+            <li>Physics-Informed Modeling</li>
+            <li>Rod Dynamics</li>
+            <li>Python / PyTorch</li>
+          </ul>
+        </div>
+        <figure class="project-visual">
+          <canvas class="pinn-network" aria-hidden="true"></canvas>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="section-inner project-detail-grid">
+        <article class="project-detail-main">
+
+          <h2>Forward and inverse problems</h2>
+          <p>
+            I implemented our lab's MATLAB formulation of nonlinear rod mechanics in Python
+            and PyTorch. In the forward problem, a prescribed bending law determines how
+            the rod responds to loading. In the inverse problem, the network represents
+            bending moment and curvature as separate fields so that their relationship can
+            be estimated from simulated observations.
+          </p>
+
+          <h2>Enforcing the equations of motion</h2>
+          <p>
+            I use automatic differentiation to evaluate spatial derivatives along the rod
+            and time derivatives in dynamic simulations. The training loss penalizes
+            violations of the governing equations, discrepancies with reference data, and
+            errors in boundary and initial conditions where applicable.
+          </p>
+
+          <h2>Convergence and constitutive identification</h2>
+          <p>
+            A central challenge is slow convergence when fitting data and enforcing the
+            mechanics simultaneously. I track each loss component and compare predicted
+            fields with analytical or numerical solutions. For three-dimensional dynamics,
+            I am testing Fourier features, data pretraining, and changes to the learning
+            rate and loss weights during Adam optimization.
+          </p>
+          <p>
+            The forward model supports a nonlinear polynomial bending law. To evaluate the
+            inverse model, I plan to compare estimated coefficients with those used in
+            the forward simulation. Reliable coefficient recovery remains an open research
+            objective.
+          </p>
+        </article>
+
+        <aside class="project-detail-aside" aria-label="Project metadata">
+          <h2>Project Notes</h2>
+          <dl class="meta-list">
+            <div>
+              <dt>Institution</dt>
+              <dd>UC Merced</dd>
+            </div>
+            <div>
+              <dt>Role</dt>
+              <dd>Rod-model implementation and neural-network experiments</dd>
+            </div>
+            <div>
+              <dt>Advisor</dt>
+              <dd><a href="https://sites.ucmerced.edu/sgoyal/research1">Dr. Sachin Goyal</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

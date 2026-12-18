@@ -1,66 +1,129 @@
-'use strict';
+document.documentElement.classList.add("js-enabled");
 
-// Inextensible planar cantilever under a vertical end force.
-// Dimensionless arc length u runs from clamp (0) to tip (1).
-// theta'' = -load*cos(theta), theta(0) = 0, theta'(1) = 0.
-// Shoot backwards from a horizontal-to-vertical tip angle using velocity Verlet.
-function elastica(load) {
-  const N = 160, h = 1 / N;
-  function shoot(angle, record) {
-    let slope = 0;
-    for (let i = N; i > 0; --i) {
-      if (record) record[i] = angle;
-      slope += 0.5 * h * load * Math.cos(angle);
-      angle -= h * slope;
-      slope += 0.5 * h * load * Math.cos(angle);
+document.addEventListener("DOMContentLoaded", () => {
+  const menuToggle = document.querySelector(".menu-toggle");
+  const navLinks = document.querySelector("#nav-links");
+  const navItems = Array.from(document.querySelectorAll(".nav-links a"));
+  const yearElement = document.querySelector("#current-year");
+
+  if (yearElement) {
+    yearElement.textContent = String(new Date().getFullYear());
+  }
+
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("is-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navItems.forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        navLinks.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+
+  // Reveal collapsed sections for both incoming links and repeated navigation.
+  function revealSection(hash) {
+    const section = document.getElementById(hash.slice(1));
+    if (section?.tagName === "DETAILS") section.open = true;
+  }
+  revealSection(location.hash);
+  window.addEventListener("hashchange", () => revealSection(location.hash));
+  navItems.forEach(link => link.addEventListener("click", () => revealSection(link.hash)));
+
+  const sectionIds = navItems
+    .map((link) => link.getAttribute("href"))
+    .filter((href) => href && href.startsWith("#"))
+    .map((href) => href.slice(1));
+
+  const sections = sectionIds
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  if ("IntersectionObserver" in window && sections.length > 0) {
+    const setActiveLink = (id) => {
+      navItems.forEach((link) => {
+        const isActive = link.getAttribute("href") === `#${id}`;
+        link.classList.toggle("is-active", isActive);
+        if (isActive) {
+          link.setAttribute("aria-current", "page");
+        } else {
+          link.removeAttribute("aria-current");
+        }
+      });
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+        if (visible.length > 0) {
+          setActiveLink(visible[0].target.id);
+        }
+      },
+      {
+        rootMargin: "-25% 0px -55% 0px",
+        threshold: [0.12, 0.32, 0.6]
+      }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+  }
+});
+
+// Decorative PINN layers with highlighted paths through the network.
+const network = document.querySelector(".intro canvas, .pinn-network");
+if (network) {
+  const ctx = network.getContext("2d");
+  function drawNetwork() {
+    const w = network.clientWidth, h = network.clientHeight;
+    const scale = Math.min(devicePixelRatio, 2);
+    network.width = w * scale;
+    network.height = h * scale;
+    ctx.scale(scale, scale);
+    const layers = [2, 7, 11, 13, 10, 6, 3].map((count, i) =>
+      Array.from({length: count}, (_, j) => [
+        w * (.07 + .14 * i),
+        h * (.5 + (j - (count - 1) / 2) * .064 + .065 * Math.sin(i * 1.25))
+      ])
+    );
+    const palette = ["#68ffda", "#a699ff", "#699aff"];
+    function connect(a, b, color, width) {
+      ctx.strokeStyle = color;
+      ctx.lineWidth = width;
+      ctx.beginPath();
+      ctx.moveTo(...a);
+      ctx.lineTo(...b);
+      ctx.stroke();
     }
-    return angle;
+    layers.slice(1).forEach((layer, i) => {
+      for (const a of layers[i]) for (const b of layer)
+        connect(a, b, "#969aff33", .7);
+    });
+    const paths = [[0,2,3,4,5,4,2],[1,5,8,7,3,1,0],[1,3,5,8,7,3,1]];
+    paths.forEach((path, k) => path.slice(1).forEach((j, i) =>
+      connect(layers[i][path[i]], layers[i+1][j], palette[k]+"99", 1.25)
+    ));
+    layers.forEach((layer, i) => layer.forEach(([x,y], j) => {
+      const k = paths.findIndex(path => path[i] === j);
+      ctx.fillStyle = k < 0 ? "#929ac4" : palette[k];
+      ctx.shadowColor = ctx.fillStyle;
+      ctx.shadowBlur = k < 0 ? 0 : 14;
+      ctx.beginPath();
+      ctx.arc(x, y, Math.min(w,h) * (k < 0 ? .005 : .009), 0, 2*Math.PI);
+      ctx.fill();
+    }));
   }
-  let lo = 0, hi = Math.PI / 2;
-  for (let i = 0; i < 36; ++i) {
-    const mid = (lo + hi) / 2;
-    if (shoot(mid) < 0) lo = mid;
-    else hi = mid;
-  }
-  const angles = [0], tip = load ? (lo + hi) / 2 : 0;
-  shoot(tip, angles);
-  let x = 0, y = 0;
-  const path = ['M64 348'];
-  for (let i = 1; i <= N; ++i) {
-    const a = (angles[i-1] + angles[i]) / 2;
-    x += h * Math.cos(a);
-    y += h * Math.sin(a);
-    if (!(i % 4)) path.push('L' + (64 + 356*x).toFixed(2) + ' ' + (348 - 356*y).toFixed(2));
-  }
-  return {d:path.join(' '), x:64+356*x, y:348-356*y, deflection:y, tip};
+  new ResizeObserver(drawNetwork).observe(network);
 }
-
-const loadInput = document.querySelector('#force');
-if (loadInput) {
-  const draw = () => {
-    const force = Number(loadInput.value);
-    const curve = elastica(force);
-    document.querySelector('#curve').setAttribute('d',curve.d);
-    document.querySelector('#tip').setAttribute('transform','translate('+curve.x+' '+curve.y+')');
-    document.querySelector('#force-arrow').style.opacity = force ? 1 : 0;
-    document.querySelector('#value').textContent = force.toFixed(1);
-    document.querySelector('#deflection').textContent = curve.deflection.toFixed(3);
-    document.querySelector('#angle').textContent = (curve.tip * 180 / Math.PI).toFixed(1) + '°';
-  };
-  loadInput.addEventListener('input',draw);
-  draw();
-}
-
-const filters = document.querySelectorAll('[data-filter]');
-filters.forEach(button => button.addEventListener('click', () => {
-  const category = button.dataset.filter;
-  filters.forEach(b => b.setAttribute('aria-pressed',String(b === button)));
-  let count = 0;
-  for (const row of document.querySelectorAll('[data-field]')) {
-    row.hidden = category !== 'All' && row.dataset.field !== category;
-    if (!row.hidden) count++;
-  }
-  document.querySelector('#count').textContent = count + (count === 1 ? ' project' : ' projects');
-}));
-document.querySelectorAll('[data-enhance]').forEach(el => el.hidden = false);
-document.querySelector('[data-print]')?.addEventListener('click', () => window.print());

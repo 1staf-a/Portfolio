@@ -3,37 +3,116 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>When does a simpler gas-well model work? | Istafa Qureshi</title>
-  <meta name="description" content="A horizontal landfill well draws gas through openings along a pipe. I studied when a one-dimensional approximation can stand in for a two-dimensional model of the well and surrounding waste.">
-  <meta name="theme-color" content="#f7f7f2">
-  <link rel="icon" href="../favicon.png">
+  <meta name="description" content="At Thompson Rivers University, I found that agreement between two gas collection models depended on whether gas could cross the outer boundary of the waste layer.">
+  <title>Pressure Losses in a Landfill Gas Well | Istafa Qureshi</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../script.js" defer></script>
 </head>
-<body id="top">
-<a class="skip" href="#main">Skip to content</a>
-<header class="wrap mast">
-  <a class="brand" aria-label="Istafa Qureshi, home" href="../index.html"><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" fill="none" d="M3 3V29 M34 16a12 12 0 1 1-24 0 12 12 0 1 1 24 0Z M23 18l12 12"/></svg><span>Istafa Qureshi</span></a>
-  <nav aria-label="Site"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#publications">Writing</a><a href="../cv.html">CV</a><a href="#contact">Contact ↘</a></nav>
-</header>
-<main class="wrap" id="main"><div class="crumb"><a href="../index.html#projects">← Project index</a><span>04 / 13</span></div>
-<section class="intro">
-  <div class="eyebrow">Fluids · Thompson Rivers University · Mitacs Globalink · 2023</div>
-  <h1>When does a simpler gas-well model work?</h1>
-  <p class="lead">A horizontal landfill well draws gas through openings along a pipe. I studied when a one-dimensional approximation can stand in for a two-dimensional model of the well and surrounding waste.</p>
-</section>
-<div class="band detail">
-  <aside><span class="eyebrow">Methods &amp; tools</span><p>COMSOL · Java API · MATLAB</p><a class="line" href="https://tru.arcabc.ca/node/3700">Read the research report ↗</a></aside>
-  <div><article><h2>Coupling two flow regimes</h2><p>In a 2D axisymmetric COMSOL model, I coupled Darcy flow in the porous waste to turbulent flow inside the pipe by matching pressure at the openings.</p></article>
-<article><h2>Running a parameter study</h2><p>I wrote Java programs using the COMSOL API to vary outlet pressure, waste permeability and aperture count. I compared pressure and collected gas mass with quasi-one-dimensional calculations in MATLAB and GNU Octave.</p></article>
-<article><h2>The boundary mattered</h2><p>Both models predicted the same collected gas mass with the outer boundary sealed. In the nominal sealed case the closed end of the pipe stayed within about 500 Pa of the outlet pressure. The predictions diverged when the outer boundary was open to the atmosphere.</p></article>
-  </div>
-</div>
-<a class="next" href="nonlinear-rod-mechanics.html"><span class="eyebrow">Next project →</span><strong>Large deflections in a cantilever</strong></a></main>
-<footer id="contact"><div class="wrap">
-  <div class="eyebrow">Contact / Merced, California</div>
-  <h2>Research collaborations<br>and internships</h2>
-  <div class="end"><a href="mailto:iqureshi@ucmerced.edu">iqureshi@ucmerced.edu ↗</a><a href="https://github.com/1staf-a">GitHub ↗</a><a href="https://linkedin.com/in/istafa-qureshi">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div>
-</div></footer>
+<body class="visual-project">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="brand" href="../index.html#top" aria-label="Istafa Qureshi home">IQ</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="menu-lines" aria-hidden="true"></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#internships">Industry</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#publications">Writing</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="project-page">
+    <section class="section project-hero" id="top">
+      <div class="section-inner">
+        <div>
+          <a class="back-link" href="../index.html#research">Back to research &amp; engineering</a>
+          <p class="eyebrow">Research report</p>
+          <h1>Pressure Losses in a Landfill Gas Well</h1>
+          <p class="hero-statement">
+            During my Mitacs Globalink internship at Thompson Rivers University in Canada, I
+            investigated when a quasi-one-dimensional model could reproduce the pressure
+            distribution and gas collection predicted by a two-dimensional model of a
+            horizontal landfill well.
+          </p>
+          <ul class="tag-list">
+            <li>COMSOL</li>
+            <li>Java API</li>
+            <li>Reduced-Order Modeling</li>
+          </ul>
+        </div>
+        <figure class="project-visual">
+          <img src="landfillgaswell.svg" width="3290" height="2080" alt="Gas enters openings above and below the horizontal pipe and flows left toward the outlet.">
+          <figcaption>Gas enters through the perforations and flows toward the outlet.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="section-inner project-detail-grid">
+        <article class="project-detail-main">
+
+          <h2>Coupling porous flow and pipe flow</h2>
+          <p>
+            Gas moves through porous waste and enters the collection pipe through a series
+            of openings. I built an axisymmetric COMSOL model that couples Darcy flow in
+            the waste to turbulent flow in the pipe by matching pressures at the openings.
+          </p>
+          <p>
+            I used the COMSOL Java API to vary outlet pressure, waste permeability, and the
+            number of openings. For each comparison, I evaluated pipe pressure profiles and
+            collected gas mass against a quasi-one-dimensional model implemented in MATLAB
+            and GNU Octave.
+          </p>
+
+          <h2>Sensitivity to the outer boundary</h2>
+          <p>
+            With no flow across the outer boundary, the models predicted equal collected
+            gas mass and similar pressure profiles. In the nominal configuration, pressure
+            at the closed end of the pipe exceeded outlet pressure by at most about 500 Pa
+            over the tested outlet pressures.
+          </p>
+          <p>
+            Holding the outer boundary at atmospheric pressure allowed gas to enter the
+            waste layer. Under this condition, the models differed in both pressure
+            distribution and collected gas mass. Agreement under a closed boundary
+            therefore provides limited evidence for using the reduced model when external
+            inflow is possible.
+          </p>
+          <p>
+            I documented the parameter combinations that led to unrealistic predictions
+            or convergence failures in my <a href="https://tru.arcabc.ca/node/3700">Mitacs Globalink internship report</a>.
+          </p>
+        </article>
+
+        <aside class="project-detail-aside" aria-label="Project metadata">
+          <h2>Project Notes</h2>
+          <dl class="meta-list">
+            <div>
+              <dt>Institution</dt>
+              <dd>Thompson Rivers University</dd>
+            </div>
+            <div>
+              <dt>Dates</dt>
+              <dd>Summer 2023</dd>
+            </div>
+            <div>
+              <dt>Research report</dt>
+              <dd><a href="https://tru.arcabc.ca/node/3700">Modeling ingress losses into a horizontal landfill gas well: Reconciling 2D turbulent flow and quasi-1D approximation</a></dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
