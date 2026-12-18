@@ -979,7 +979,7 @@ a.project-link {
 .home .site-header { background: #05070df5 }
 .intro { overflow:hidden }
 .intro .section-inner { position:relative; padding-block:clamp(5rem,11vw,10rem) }
-.intro canvas { position:absolute; inset:0 auto 0 45%; width:62%; height:100%; pointer-events:none }
+.intro canvas { position:absolute; inset:0 auto 0 51%; width:52%; height:100%; pointer-events:none }
 .bio { position:relative; width:52%; font-size:1.17rem; color:var(--color-text-muted) }
 .bio h1 { font-size:clamp(3rem,6.6vw,5.3rem); color:var(--color-text); letter-spacing:-.065em; margin:1.2rem 0 }
 .bio strong { color:#c7bbff; font-weight:500 }
