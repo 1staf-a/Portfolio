@@ -6,15 +6,10 @@
   <meta name="description" content="In a lab collaboration, I studied how delayed feedback produces sustained shoulder oscillations in a two-link arm model and changes their amplitude and frequency.">
   <title>Delayed Feedback in a Double Pendulum | Istafa Qureshi</title>
   <link rel="icon" type="image/png" sizes="64x64" href="../favicon.png">
-  <link rel="stylesheet" href="../styles.css?v=92c8b83221">
+  <link rel="stylesheet" href="../styles.css?v=interactive-20261217">
   <script src="../script.js?v=efe9d67981" defer></script>
   <script src="pendulum.js?v=0d081f0f78" defer></script>
-  <script src="tremor-video.js" defer></script>
-  <style>
-    .motion-example { margin: 1.5rem 0 0; }
-    .motion-example video { display: block; width: 100%; height: auto; border-radius: 8px; background: #09111f; }
-    .motion-example figcaption { margin-top: .75rem; color: var(--color-text-muted); font-size: .9rem; }
-  </style>
+  <script src="arm-replay.js?v=interactive-20261217" defer></script>
 </head>
 <body class="pendulum-page">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -107,13 +102,16 @@
           </p>
 
 
-          <figure class="motion-example">
-            <video controls muted loop playsinline preload="none" width="1280" height="720"
-                   poster="static-tremor.webp" src="static-tremor.mp4" aria-label="Static hold and synchronized shoulder phase portrait">
-              <a href="static-tremor.mp4">Watch the static hold</a>
-            </video>
-            <figcaption>At 4 ms of delay, the shoulder traces a limit cycle. Playback is 10&times; slower and joint motion is magnified 75&times;. The phase portrait retains its original scale.</figcaption>
+          <figure class="arm-replay" aria-label="Static hold and synchronized shoulder phase portrait" data-case="hold" hidden>
+
+            <figcaption>Static hold &middot; 4 ms delay</figcaption>
+
+            <div class="replay-panels"></div>
+
+            <small>Only the arm motion is magnified. The plot shows the recorded shoulder angle from vertical and angular velocity.</small>
+
           </figure>
+          <noscript><p>Enable JavaScript to use this interactive replay.</p></noscript>
 
           <h2>Path tracking under delayed feedback</h2>
           <p>
@@ -128,13 +126,16 @@
             the baseline endpoint. These comparisons quantify sensitivity to delay for a
             fixed controller. They do not establish a physiological threshold for tremor.
           </p>
-          <figure class="motion-example">
-            <video controls muted loop playsinline preload="none" width="1280" height="720"
-                   poster="motion-comparison.webp" src="motion-comparison.mp4" aria-label="Hand trajectories with zero and 18 milliseconds of delay">
-              <a href="motion-comparison.mp4">Watch the moving-target comparison</a>
-            </video>
-            <figcaption>The hand traces a smooth path at zero delay and oscillates at 18 ms. Both simulations play at half speed on the same spatial scale.</figcaption>
+          <figure class="arm-replay" aria-label="Synchronized comparison of hand trajectories" data-case="motion" hidden>
+
+            <figcaption>Hand trajectories &middot; moving target</figcaption>
+
+            <div class="replay-panels"></div>
+
+            <small>Both arms follow the same command. The trails show the simulated hand positions at the same scale.</small>
+
           </figure>
+          <noscript><p>Enable JavaScript to use this interactive replay.</p></noscript>
         </article>
 
         <aside class="project-detail-aside" aria-label="Project metadata">

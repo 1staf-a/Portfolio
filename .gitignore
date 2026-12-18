@@ -1,4 +1,10 @@
-# Private simulation exports and replay scripts
-/projects/arm-data.js
-/projects/arm-replay.js
+# Local-only visual source exports, scripts, previews, and backup snapshots
+/.local-visual-backup/
 /projects/initial-conditions-shoulder.png
+/projects/*.mat
+/projects/*.xlsx
+/projects/*.csv
+/projects/*.slx
+/projects/*.mdl
+/projects/*.zip
+# arm-data.js contains only approved replay samples; arm-replay.js is the browser renderer.

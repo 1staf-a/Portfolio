@@ -1081,3 +1081,107 @@ a.project-link {
 @media (max-width: 850px) {
   .project-visual { width: min(100%, 540px); margin-inline: auto }
 }
+
+/* Recorded Simulink replays */
+
+.arm-replay {
+
+  container-type: inline-size;
+
+  margin: 1.75rem 0 0;
+
+  background: #09111f;
+
+  border: 1px solid #25334a;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+}
+
+.arm-replay figcaption { padding: 1rem 1rem .5rem; font-weight: 600 }
+
+.replay-panels { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: .5rem 0 }
+
+.replay-panels:empty::before, .replay-panels:empty::after {
+
+  content: "";
+
+  aspect-ratio: 320 / 254;
+
+  width: min(100%, 360px);
+
+  margin: auto;
+
+}
+
+.replay-panels svg { width: 100%; display: block; font-variant-numeric: tabular-nums }
+
+.replay-panels svg + svg { border-left: 1px solid #25334a }
+
+.arm-replay small { display: block; color: #bdc6dc; padding: 0 1rem 1rem; line-height: 1.5 }
+
+.replay-controls {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  gap: .7rem 1rem;
+
+  padding: 1rem;
+
+  font-size: .875rem;
+
+  font-variant-numeric: tabular-nums;
+
+}
+
+.replay-controls label, .replay-controls > div { display: flex; align-items: center; gap: .5rem }
+
+.replay-controls > div { width: 100% }
+
+.replay-controls input { accent-color: #53ead0; cursor: pointer; width: 6rem; min-width: 0 }
+
+.replay-controls .seek { flex: 1 }
+
+.replay-controls output { min-width: 4ch }
+
+.replay-controls button, .replay-controls select {
+
+  background: #101d30;
+
+  color: #84edda;
+
+  border: 1px solid #42506a;
+
+  padding: .45rem .65rem;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font: inherit;
+
+  min-width: 4.5rem;
+
+}
+
+.replay-controls button:hover { border-color: currentColor }
+
+@container (max-width: 545px) {
+
+  .replay-panels { grid-template-columns: 1fr }
+
+  .replay-panels svg { max-width: 360px; margin: auto }
+
+  .replay-panels svg + svg { border-left: 0; border-top: 1px solid #25334a; margin-top: .5rem }
+
+}
+.replay-controls button:not(:disabled), .replay-controls select { cursor: pointer; }
+.replay-controls :is(button, select, input):focus-visible { outline: 2px solid #84edda; outline-offset: 3px; }
+.replay-controls :disabled { opacity: .55; cursor: default; }
+.replay-controls time { font-variant-numeric: tabular-nums; min-width: 8ch; text-align: right; }
